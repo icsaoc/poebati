@@ -1,0 +1,9 @@
+{
+  "name": "poebati",
+  "version": "1.0.0",
+  "description": "Mod de vorbă moldovenesc pentru agenți AI: același răspuns tehnic, alt grai. Mat idiomatic, ținta sînt bug-urile, nu omul.",
+  "author": {
+    "name": "XAOC",
+    "url": "https://github.com/icsaoc"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "poebati",
+  "description": "Mod de vorbă moldovenesc pentru agenți AI.",
+  "owner": {
+    "name": "XAOC",
+    "url": "https://github.com/icsaoc"
+  },
+  "plugins": [
+    {
+      "name": "poebati",
+      "description": "Agentul răspunde ca un inginer moldovean cu douăzeci de ani de producție în spate.",
+      "source": "./",
+      "category": "fun"
+    }
+  ]
+}
