@@ -11,6 +11,7 @@ permissions:
 jobs:
   smoke-test:
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
     runs-on: ${{ matrix.os }}

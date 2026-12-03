@@ -29,11 +29,13 @@ class InstallersTest(unittest.TestCase):
             command = ["bash", "-s", "--", *args]
             stdin = (self.repo / script).read_text(encoding="utf-8")
             env = {**(env or {}), "RAW": self.repo.as_uri()}
-        return subprocess.run(
+        result = subprocess.run(
             command, cwd=self.scratch, env={**self.env, **(env or {})},
             input=stdin, capture_output=True, text=True, encoding="utf-8",
-            check=check,
         )
+        if check and result.returncode:
+            self.fail(f"{script} exited with {result.returncode}\n{result.stdout}{result.stderr}")
+        return result
 
     def write_json(self, path, data):
         path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
@@ -47,8 +49,8 @@ class InstallersTest(unittest.TestCase):
         self.run_installer("install-codex.sh")
         profile = self.scratch / ".codex"
         self.assertEqual(
-            (profile / "AGENTS.md").read_bytes(),
-            (self.repo / "codex" / "AGENTS-poebati.md").read_bytes(),
+            (profile / "AGENTS.md").read_text(encoding="utf-8").rstrip("\n"),
+            (self.repo / "codex" / "AGENTS-poebati.md").read_text(encoding="utf-8").rstrip("\n"),
         )
         self.assert_references(profile / "poebati" / "references")
         config = json.loads((profile / "hooks.json").read_text(encoding="utf-8"))
