@@ -1,358 +1,84 @@
-<p align="center">
-  <img src="./docs/assets/poebati.png" alt="POEBATI" width="600">
-</p>
+<h1>
+  <img src="./docs/assets/poebati.png" alt="Poebati — grai moldovenesc pentru inginerie" width="800">
+</h1>
 
-<h1 align="center">POEBATI</h1>
+Skill de grai moldovenesc pentru agenți de programare. Pentru depanare, code review și mesaje de incident. Schimbă tonul răspunsului și păstrează termenii tehnici, comenzile și erorile exact.
 
-<p align="center">
-  <strong>La ce-ți trebuie tot dicționarul, cînd ai patru rădăcini</strong>
-</p>
+> „Deploy-ul s-a naibit. `DATABASE_URL` e gol. Verific de ce nu ajunge variabila în mediul de deploy.”
 
-<p align="center">
-  Aceeași precizie, dar mai repede.<br>
-  Din primul cuvînt se înțelege dacă merge — sau s-a naibit.
-</p>
-
-<p align="center">
-  <a href="./CIFRE-ONESTE.md"><img src="https://img.shields.io/badge/economie_de_r%C4%83d%C4%83cini-~96%25-brightgreen" alt="economie de rădăcini ~96%"></a>
-  <a href="./CIFRE-ONESTE.md"><img src="https://img.shields.io/badge/dovedit-CIFRE--ONESTE.md-blue" alt="dovedit"></a>
-</p>
-
-<p align="center"><sub>18+ · mat idiomatic, aplicat, din popor. · inspirat de <a href="https://github.com/JuliusBrussee/caveman">caveman</a></sub></p>
-
----
-
-Matul moldovenesc — morfologie generativă: patru rădăcini plus prefixe și sufixe,
-mai bun decît Caveman. Caveman economisește cuvinte. POEBATI economisește rădăcini.
-Un «s-a naibit» — asta e "the service has unexpectedly crashed and requires
-investigation", doar că se înțelege din prima.
-
-## Înainte / După
-
-<table>
-<tr>
-<th width="50%">🗣️ Agent obișnuit</th>
-<th width="50%">🚬 POEBATI</th>
-</tr>
-<tr>
-<td valign="top">
-
-> Implementarea a eșuat deoarece variabila de mediu `DATABASE_URL` este goală, ceea ce a dus la refuzul conexiunii la baza de date. Recomand verificarea configurației.
-
-</td>
-<td valign="top">
-
-> Deploy-ul s-a naibit: `DATABASE_URL` gol. Huine întrebare, repar.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Rebase-ul s-a încheiat remarcabil de curat — toate cele patruzeci de commit-uri au fost aplicate fără nici un conflict.
-
-</td>
-<td valign="top">
-
-> Rebase-ul a intrat ca dracu: patruzeci de commit-uri, nici un conflict.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Testul a eșuat din nou la a treia încercare. Pare a fi o problemă intermitentă de timing, nu o regresie reală. Sugerez investigarea testului instabil.
-
-</td>
-<td valign="top">
-
-> Iar testul ăsta ebucios a picat pe timeout. A treia oară azi, m-o zaibit. Verific dacă `sleep(2)` îl face să pice.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Am observat că proiectul include left-pad ca dependență. Dat fiind că funcționalitatea poate fi implementată în trei linii, am putea lua în considerare eliminarea ei.
-
-</td>
-<td valign="top">
-
-> Nahuia left-pad aici? Trei linii de cod. L-am șters.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Este interesant că race condition-ul nu se mai reproduce după adăugarea logurilor. Este o situație clasică de heisenbug și va necesita investigații suplimentare.
-
-</td>
-<td valign="top">
-
-> Am băgat loguri și bugul s-a oebit. Cursa nu se mai reproduce, pare heisenbug. Verific pool-ul de conexiuni.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Acest modul a fost scris în 2014 și conține mai multe pattern-uri care nu mai sînt considerate bune practici. O refactorizare atentă ar fi benefică, deși implică anumite riscuri.
-
-</td>
-<td valign="top">
-
-> Modul din 2014, rușine ebită: jQuery, callback-uri, state global. Aș rihtui, dar merge — nu-l ating.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Ne confruntăm cu un incident critic în producție. Baza de date primară nu răspunde, iar replicile au rămas semnificativ în urmă.
-
-</td>
-<td valign="top">
-
-> Pizdeț: primarul nu răspunde, replicile au rămas în urmă cu o oră. Verific pînă unde au ajuns replicile și ce putem recupera înainte de failover.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> O sugestie mică: luați în considerare redenumirea acestei variabile pentru lizibilitate. În rest, pull request-ul arată bine.
-
-</td>
-<td valign="top">
-
-> Codul e zaebisi, dă-l la merge. Nu mă leg, dar `data2` — pizdric: de pe pula tocmai 2?
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Conform documentației, acest endpoint ar trebui să returneze 404 pentru resursele lipsă. În practică însă returnează 200 cu un body gol.
-
-</td>
-<td valign="top">
-
-> În docă e pizdeș: promit 404, în realitate — 200 cu body gol. Verific body-ul.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Timpii de răspuns s-au degradat treptat în ultima săptămînă, probabil din cauza unei interogări fără index pe tabela events, care crește.
-
-</td>
-<td valign="top">
-
-> Latența se duce pe pizdă de-o săptămînă. Suspectez o interogare fără index pe tabela `events`, care tot crește.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Este straniu — funcționează corect în mediul meu local. Problema poate fi legată de diferențele de configurare dintre medii.
-
-</td>
-<td valign="top">
-
-> Local zaebisi, pe prod — huie. Încep cu diferențele de configurare.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Gestionarea erorilor pare complet absentă din acest modul și nu a fost niciodată implementată.
-
-</td>
-<td valign="top">
-
-> Gestionarea erorilor? Acolo huie o dormit.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> A început o defecțiune în cascadă: Redis a căzut, sesiunile s-au prăbușit, iar retry-urile clienților au supraîncărcat baza de date.
-
-</td>
-<td valign="top">
-
-> S-a pornit pizda pe dealuri: a căzut redis — s-au prăbușit sesiunile — retry-urile au culcat baza. Repar rădăcina.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Instanța nou provizionată este complet curată, fără derivă de configurare acumulată.
-
-</td>
-<td valign="top">
-
-> Am ridicat o instanță nouă — nici musca n-o ebit. Configurația e curată, exact ca în imagine.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-> Am pregătit un hotfix și îl voi implementa imediat în producție.
-
-</td>
-<td valign="top">
-
-> Huiac-huiac — și în prod.
-
-</td>
-</tr>
-</table>
-
-Tehnic nu s-o pierdut nici-o pulă. Suflet — de pula.
-
-```
-┌──────────────────────────────────────────────┐
-│  tokeni economisiți       ░░░░░░░░░       0% │
-│  rădăcini folosite        ░░░░░░░░░        4 │
-│  precizie tehnică         █████████     100% │
-│  claritatea pizdețului    █████████     100% │
-│  suflet                   █████████      +∞  │
-└──────────────────────────────────────────────┘
-```
-
-## Bench-uri nu avem
-
-Cifrele oneste sînt în [CIFRE-ONESTE.md](./CIFRE-ONESTE.md). Spoiler: tokeni nu
-economisește nici-o pulă. În schimb, dejurnistul care citește la trei noaptea
-«s-a naibit, repar» se simte mai puțin singur decît cel care citește
-"the service has entered a degraded state". Asta e metrica.
-
-Cît despre mat în cod — [știința deja bănuiește ceva](https://habr.com/ru/news/722912/),
-iar [Ars Technica confirmă](https://arstechnica.com/science/2023/03/is-code-that-contains-swears-higher-quality-than-code-that-does-not/):
-repozitoriile cu înjurături în comentarii au luat la SoftWipe mai multe puncte.
-
-În scurgerea din aprilie a Claude Code s-a găsit `userPromptKeywords.ts` — regex pe
-`wtf`, `omfg`, `dumbass` și alte semne că agentul a scos din sărite utilizatorii.
-[Matul e considerat semnal să te mai gîndești o dată](https://www.pcworld.com/article/3104748/claude-code-is-scanning-your-messages-for-curse-words.html).
+[Instalare](#instalare) · [Exemple](#cum-sună) · [Vorbular](./skills/poebati/references/vorbular.md) · [Licență MIT](./LICENSE)
 
 ## Instalare
 
-```bash
-# Claude Code — plugin
-claude plugin marketplace add icsaoc/poebati && claude plugin install poebati@poebati
+**Codex, Cursor, Windsurf și alți agenți compatibili** · [Node.js și Skills CLI](https://github.com/vercel-labs/skills#install-a-skill)
 
-# Cursor / Codex / Windsurf și altele — prin skills registry
+```sh
 npx skills add icsaoc/poebati
 ```
 
-## **Activezi:** `/poebati` sau zi «vorbim moldovenește / m-o zaibit». **Oprești:** «mod normal».
+Alege agentul în meniul de instalare. În Codex, invocă skill-ul cu `$poebati`.
 
-## Pentru totdeauna: output style
+**Claude Code**
 
-Plugin-ul se activează pe sesiune. Dacă vrei ca Claude Code să vorbească așa
-mereu — pune output style, cu o singură comandă:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/icsaoc/poebati/main/install.sh | bash
+```sh
+claude plugin marketplace add icsaoc/poebati
+claude plugin install poebati@poebati
 ```
 
-Scriptul pune [output-styles/poebati.md](./output-styles/poebati.md) și skill-ul în
-`~/.claude/`, scrie `"outputStyle": "Poebati"` în `~/.claude/settings.json` și
-înregistrează [hook-ul pe fiecare tură](./hooks/style-reminder.sh). Stilul e scris
-în același format ca stilurile native Claude Code, iar hook-ul îi dă aceeași
-reamintire la fiecare tură — harness-ul percepe Poebati ca pe un stil încorporat,
-și tonul nu se stinge nici la a suta tură. Repornești sesiunea — și gata.
-Revii la tonul obișnuit: `/config` → Output style → `Default`.
+În Claude Code, folosește `/poebati:poebati`. Pentru tonul obișnuit, spune **„mod normal”**.
 
-## Codex CLI
+Depozitul e privat. Instalarea din GitHub cere acces la `icsaoc/poebati` prin Git în terminal.
 
-Aceeași schemă pentru OpenAI Codex CLI — cu o singură comandă:
+<details>
+<summary>Stil implicit în Codex CLI și Claude Code</summary>
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/icsaoc/poebati/main/install-codex.sh | bash
-```
+### Codex CLI
 
-Scriptul adaugă secțiunea Poebati în `~/.codex/AGENTS.md` (instrucțiuni globale,
-încărcate la fiecare sesiune; conținutul tău nu se atinge — secțiunea trăiește între
-marcaje), pune vorbularul în `~/.codex/poebati/references/` și înregistrează
-hook-ul `UserPromptSubmit` în `~/.codex/hooks.json` — aceeași reamintire la fiecare
-tură ca în Claude Code. Actualizarea — aceeași comandă. Scoatem:
+Clonează depozitul și rulează instalatorul dintr-un mediu Bash cu Python 3:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/icsaoc/poebati/main/install-codex.sh | bash -s -- --uninstall
+git clone https://github.com/icsaoc/poebati.git
+cd poebati
+bash ./install-codex.sh
 ```
 
-Dacă hook-urile nu pornesc — activează-le în `~/.codex/config.toml`:
-`[features]` → `codex_hooks = true`. Ca caracterul nativ al Codex să nu se certe
-cu Poebati, tot acolo poți pune `personality = "none"`.
+[Instalatorul Codex](./install-codex.sh) adaugă secțiunea Poebati în `~/.codex/AGENTS.md`, copiază referințele și configurează reminderul `UserPromptSubmit`. Deschide o sesiune nouă și aprobă hook-ul cu `/hooks`. Pentru dezactivare, rulează `bash ./install-codex.sh --uninstall`.
 
-## Alege calibrul
+### Claude Code
 
-Trei niveluri. Comutare: `/poebati <nivel>`. Ține pînă la sfîrșitul sesiunii.
+[Instalatorul de stil](./install.sh) folosește `RAW` pentru a găsi fișierele. Dintr-o clonă locală, în Bash, poți folosi copia de pe disc:
 
-| Nivel | Aceeași idee |
-|---|---|
-| *agent obișnuit* | Copilul învelit în `memo` primește o referință nouă la fiecare randare a părintelui. Creează obiectul cu `useMemo` ca să stabilizezi referința. |
-| `lite` | Obiectul inline are altă referință la fiecare randare. `memo` vede prop-ul schimbat. Creează obiectul cu `useMemo`. |
-| `full` *(default)* | Huine întrebare. Obiectul inline capătă altă referință, iar `memo` vede prop-ul schimbat. Creează obiectul cu `useMemo` și pune-i dependențele corect. |
-| `ultra` | Da' ce dracu, clasica genului. Părintele face obiect nou huiac-huiac. `memo` vede referința nouă și copilul se randează. Creează obiectul cu `useMemo` și pune-i toate dependențele. |
+```bash
+RAW="file://$PWD" bash ./install.sh
+```
 
-## Scara stărilor proiectului
+Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, setează și stilul implicit în `settings.json`. În Claude Code, alegi stilul din `/config` → **Output style**. Pentru a reveni la cel obișnuit, alegi **Default**.
 
-Zece trepte de la noroc la prăpăd total. Emoția se calibrează după gravitate:
-nu pizdeț la mărunțiș, nu «huine întrebare» la pierdere de date — atunci matul
-se crede.
+</details>
 
-| # | Stare | Cum sună |
-|---|-----------|-----------|
-| 1 | Triumf | ohuenno, de te caci pe tine, ahuiencik, ca dracu |
-| 2 | Normă | zaebisi, pizdos, nehuiova |
-| 3 | Mărunțiș | huine întrebare, pizdric, huiac |
-| 4 | Ciudățenie | o huinea oarecare, de pe pula, huie să pricepi |
-| 5 | Muncă degeaba | ebleală, a te conoibi, a te năibi |
-| 6 | Stagnare | a da cu huie în vînt, huie o dormit acolo |
-| 7 | Degradare | s-a dus pe pizdă, s-a pornit pizda pe dealuri |
-| 8 | A căzut | s-a naibit, s-a pizdit, ebs |
-| 9 | Critic | pizdeț, o să ne ebim după |
-| 10 | Catastrofă | pizdeț total, s-a acoperit cu pizdă, la dracu |
+## Cum sună
 
-## Ce e înăuntru
+**Test intermitent**
 
-- Vorbular cu 150+ intrări și mapare inginerească — nucleul în SKILL.md, complet în
-  [references/vorbular.md](./skills/poebati/references/vorbular.md): de la «pizdric»
-  la «s-a pornit pizda pe dealuri». Fișierul indică inventarul chișinăuian folosit
-  la comparație și explică statutul intrărilor.
-- Scara stărilor + scene-etalon în [references/scenariuri.md](./skills/poebati/references/scenariuri.md):
-  review la cod prost, test flaky, docă mincinoasă, estimare de termene, recunoașterea
-  propriului proeb.
-- Ontologia domeniului în [references/ontologie.md](./skills/poebati/references/ontologie.md):
-  PIZDA ca buclă recursivă de feedback după Luhmann, PULA = ∇(Zidire), și verbul de
-  lucru «a se pizdi» — despre agentul care se învîrte în propriile fix-uri.
-- Reguli de fier: cod, commit-uri, PR și docuri — curat; matul pe bug-uri, niciodată
-  pe tine; la avertismente de security și `DROP TABLE` — fără glume.
-- Formule la culmi: «de te caci pe tine», «hui s nim», «iaca pula», «s-a pornit pizda
-  pe dealuri».
+> „Iar a picat pe timeout, m-o zaibit. Rulez testul singur și apoi cu suita, să văd ce stare rămâne între teste.”
 
-## Cum funcționează
+**Review de cod**
 
-1. Instalare.
-2. ???
-3. Profit!
+> „Codul e zaebisi. Am un pizdric la `data2`: pune-i nume după ce ține în el.”
 
-## Omagiu
+**Incident în producție**
 
-Skill-ul ăsta e o adaptare moldovenească a lui [pohuy](https://github.com/smixs/pohuy)
-de [Serge Shima](https://github.com/smixs). Structura, ontologia, scara stărilor și
-o parte din umor vin de acolo. Graiul, vorbularul și calibrul — de la noi.
+> „Pizdeț. Primarul nu răspunde, iar replica e cu o oră în urmă. Verific până unde a aplicat replica scrierile, apoi decidem dacă facem failover.”
 
----
+**Calibru.** `lite` folosește argou doar la statusuri. `full` e implicit. `ultra` folosește mai multe idiomuri. Specifică nivelul la activare, de exemplu `$poebati lite` în Codex sau `/poebati:poebati lite` în Claude Code.
 
-<sub>MIT — nu-mi fute mosorica.</sub>
+**Unde se oprește.** Stilul rămâne în chat. Codul, commiturile și PR-urile rămân curate. Avertismentele de securitate și pașii ireversibili se scriu literal, fără glume.
+
+## Din repo
+
+- [Vorbular](./skills/poebati/references/vorbular.md) · expresii, sensuri și exemple de uz
+- [Scenarii](./skills/poebati/references/scenariuri.md) · zece trepte, de la un deploy reușit la pierdere de date
+- [Ontologie](./skills/poebati/references/ontologie.md) · ce se întâmplă când fiecare remediere strică altceva
+- [Cifre oneste](./CIFRE-ONESTE.md) · nota proiectului despre tokeni și limitele măsurării
+
+Adaptare moldovenească după [pohuy, de Serge Shima](https://github.com/smixs/pohuy).
