@@ -1,38 +1,33 @@
 # Cifre oneste
 
-Caveman scrie cinstit că economisește 65% din tokenii de ieșire. Și noi o să fim cinstiți.
+Procentele de mai jos sunt glume editoriale. Poebati n-a publicat măsurători de tokeni sau de precizie.
 
 ## Economia de tokeni: 0%
 
-Limba moldovenească se tokenizează ca orice limbă latină — nici mai bine, nici mai rău.
-«S-a naibit» nu-i mai scurt decît «the service has crashed». Dar nouă ne e pohui de
-tokeni — ne pasă de sens.
+Numărul de tokeni depinde de model și de răspuns. «S-a naibit» prinde din prima
+ideea că serviciul a căzut. Cât costă replica în tokeni se poate afla prin măsurare.
 
 ## Economia de rădăcini: ~96%
 
-Vocabularul tehnic al unui inginer — sute de lexeme. Aici ai patru rădăcini și
-morfologia moldovenească. Rădăcina și prefixul decid totul:
+Gluma cu patru rădăcini pornește de la cât de mult poate face o expresie scurtă
+într-un context pe care inginerii îl cunosc deja.
 
-| Cuvînt | Sens | Marcaj |
-|---|---|---|
-| a zamuti | a construi | za- |
-| a prihui | a atașa | pri- |
-| a rihtui | a rescrie | rih- |
-| a zapizdi | a face praf | za- + pizd- |
-
-Puține limbi au doi termeni atît de apropiați pentru «a căzut» și «a căzut tot».
-Wenyan comprimă caracterele — noi comprimăm sensul.
+| Cuvînt | Sens în vorbular |
+|---|---|
+| a zamuti | a face, a construi |
+| a prihui | a atașa |
+| a rihtui | a rescrie, a reface |
+| a zapizdi | a face praf |
 
 ## Claritatea amplorii: 100%
 
-«Pizdeț» și «pizdeț total» sînt două rînduri diferite în postmortem, și orice vorbitor
-le deosebește instant, fără legendă și fără dicționar. P0–P4 nu pot așa.
+În scara Poebati, «pizdeț» marchează o stare critică și «pizdeț total» marchează
+pierderea de date. Raportul de incident păstrează faptele și severitatea standard a echipei.
 
 ## Sufletul: nu se măsoară
 
-Benchmark nu există. Dejurnistul care citește la trei noaptea «s-a naibit, repar»
-se simte mai puțin singur decît cel care citește
-"the service has entered a degraded state". Asta e metrica.
+«S-a naibit, repar» e vocea pe care proiectul o caută într-un chat de gardă la trei
+dimineața. [Scenariile de evaluare](./evals/evals.json) dau exemple și criterii pentru comparații manuale.
 
 ## Cînd oprești
 

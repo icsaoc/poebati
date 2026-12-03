@@ -27,10 +27,10 @@ claude plugin install poebati@poebati
 
 În Claude Code, folosește `/poebati:poebati`. Pentru tonul obișnuit, spune **„mod normal”**.
 
-Depozitul e privat. Instalarea din GitHub cere acces la `icsaoc/poebati` prin Git în terminal.
-
 <details>
 <summary>Stil implicit în Codex CLI și Claude Code</summary>
+
+Instalatoarele de mai jos folosesc Bash pe Linux și macOS. În WSL ele configurează profilul din WSL. Pentru Codex nativ pe Windows, folosește instalarea skill-ului cu `npx skills add`.
 
 ### Codex CLI
 
@@ -42,17 +42,17 @@ cd poebati
 bash ./install-codex.sh
 ```
 
-[Instalatorul Codex](./install-codex.sh) adaugă secțiunea Poebati în `~/.codex/AGENTS.md`, copiază referințele și configurează reminderul `UserPromptSubmit`. Deschide o sesiune nouă și aprobă hook-ul cu `/hooks`. Pentru dezactivare, rulează `bash ./install-codex.sh --uninstall`.
+[Instalatorul Codex](./install-codex.sh) adaugă secțiunea Poebati în `~/.codex/AGENTS.md`, copiază referințele și configurează reminderul `UserPromptSubmit`. Deschide o sesiune nouă și aprobă hook-ul cu `/hooks`. Comanda `bash ./install-codex.sh --uninstall` scoate secțiunea și hook-ul Poebati. Referințele rămân pe disc.
 
 ### Claude Code
 
-[Instalatorul de stil](./install.sh) folosește `RAW` pentru a găsi fișierele. Dintr-o clonă locală, în Bash, poți folosi copia de pe disc:
+Din aceeași clonă, rulează [instalatorul de stil pentru Claude Code](./install.sh):
 
 ```bash
-RAW="file://$PWD" bash ./install.sh
+bash ./install.sh
 ```
 
-Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, setează și stilul implicit în `settings.json`. În Claude Code, alegi stilul din `/config` → **Output style**. Pentru a reveni la cel obișnuit, alegi **Default**.
+Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, setează stilul implicit și reminderul în `settings.json`. În Claude Code, alegi stilul din `/config` → **Output style**. Pentru a reveni la cel obișnuit, alegi **Default**.
 
 </details>
 
@@ -79,6 +79,7 @@ Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, sete
 - [Vorbular](./skills/poebati/references/vorbular.md) · expresii, sensuri și exemple de uz
 - [Scenarii](./skills/poebati/references/scenariuri.md) · zece trepte, de la un deploy reușit la pierdere de date
 - [Ontologie](./skills/poebati/references/ontologie.md) · ce se întâmplă când fiecare remediere strică altceva
-- [Cifre oneste](./CIFRE-ONESTE.md) · nota proiectului despre tokeni și limitele măsurării
+- [Cifre oneste](./CIFRE-ONESTE.md) · nota editorială a proiectului
+- [Scenarii de evaluare](./evals/evals.json) · prompturi și criterii pentru comparații manuale
 
 Adaptare moldovenească după [pohuy, de Serge Shima](https://github.com/smixs/pohuy).

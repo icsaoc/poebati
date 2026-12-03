@@ -8,16 +8,18 @@
 # sessions. This hook emits the exact same reminder line for whatever custom
 # style is active, closing that gap.
 #
-# Install: install.sh --enforce   (or copy this file and register it under
+# Install: bash ./install.sh   (or copy this file and register it under
 # hooks.UserPromptSubmit in ~/.claude/settings.json)
 
-settings="${CLAUDE_DIR:-$HOME/.claude}/settings.json"
+profile_dir="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+settings="${CLAUDE_DIR:-$profile_dir}/settings.json"
 [ -f "$settings" ] || exit 0
 
 if command -v python3 >/dev/null 2>&1; then
   style=$(python3 -c 'import json,sys
 try:
-    print(json.load(open(sys.argv[1])).get("outputStyle") or "")
+    with open(sys.argv[1], encoding="utf-8-sig") as settings:
+        print(json.load(settings).get("outputStyle") or "")
 except Exception:
     pass' "$settings")
 else
@@ -26,7 +28,7 @@ fi
 
 # Built-ins already get this reminder from Claude Code itself.
 case "$style" in
-  ""|default|Proactive|Explanatory|Learning) exit 0 ;;
+  ""|default|Default|Proactive|Concise|Explanatory|Learning) exit 0 ;;
 esac
 
 echo "$style output style is active. Remember to follow the specific guidelines for this style."

@@ -1,95 +1,104 @@
 #!/usr/bin/env bash
-# Instalarea stilului «Poebati» pentru OpenAI Codex CLI cu o singură comandă:
+# Instalează stilul global Poebati în Codex CLI:
+#   bash ./install-codex.sh
+#   bash ./install-codex.sh --uninstall
+# Din URL:
 #   curl -fsSL https://raw.githubusercontent.com/icsaoc/poebati/main/install-codex.sh | bash
-#
-# Dezinstalare:
-#   ... | bash -s -- --uninstall
-#
-# Instalează:
-#   ~/.codex/AGENTS.md                — secțiunea Poebati între marcajele <!-- poebati:start/end -->
-#                                       (restul conținutului fișierului nu se atinge)
-#   ~/.codex/poebati/references/      — vorbularul complet și scenele-etalon
-#   ~/.codex/hooks.json               — hook UserPromptSubmit: reamintirea stilului la fiecare tură,
-#                                       același mecanism ca la stilurile Claude Code
 set -euo pipefail
 
-CODEX_DIR="${CODEX_DIR:-$HOME/.codex}"
+CODEX_DIR="${CODEX_DIR:-${CODEX_HOME:-$HOME/.codex}}"
 RAW="${RAW:-https://raw.githubusercontent.com/icsaoc/poebati/main}"
 MODE="${1:-install}"
-
-command -v python3 >/dev/null 2>&1 || { echo "e nevoie de python3"; exit 1; }
-
 REMINDER='echo "{\"hookSpecificOutput\":{\"hookEventName\":\"UserPromptSubmit\",\"additionalContext\":\"Poebati style is active. Remember to follow the specific guidelines of the Poebati Style section in AGENTS.md.\"}}"'
 
-if [ "$MODE" = "--uninstall" ]; then
-  python3 - "$CODEX_DIR" <<'PY'
-import json, os, re, sys
-codex = sys.argv[1]
-agents = os.path.join(codex, "AGENTS.md")
-if os.path.exists(agents):
-    text = open(agents).read()
-    new = re.sub(r"\n?<!-- poebati:start -->.*?<!-- poebati:end -->\n?", "\n", text, flags=re.S)
-    open(agents, "w").write(new)
-hooks_path = os.path.join(codex, "hooks.json")
-if os.path.exists(hooks_path):
-    data = json.load(open(hooks_path))
-    ups = data.get("hooks", {}).get("UserPromptSubmit", [])
-    data.get("hooks", {})["UserPromptSubmit"] = [
-        g for g in ups
-        if not any("Poebati style is active" in h.get("command", "") for h in g.get("hooks", []))
-    ]
-    json.dump(data, open(hooks_path, "w"), indent=2, ensure_ascii=False)
-print("Poebati a fost scos din Codex. Repornește codex.")
+case "$MODE" in
+  install|--uninstall) ;;
+  *) echo "Utilizare: bash install-codex.sh [--uninstall]" >&2; exit 2 ;;
+esac
+command -v python3 >/dev/null 2>&1 || { echo "Este necesar Python 3." >&2; exit 1; }
+
+stage="$(mktemp -d)"
+trap 'rm -rf -- "$stage"' EXIT
+if [ "$MODE" = install ]; then
+  SOURCE_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]:-/dev/null}")" && pwd)"
+  fetch_file() {
+    local relative_path="$1"
+    local destination="$2"
+    if [ -f "$SOURCE_DIR/codex/AGENTS-poebati.md" ]; then
+      cp "$SOURCE_DIR/$relative_path" "$destination"
+    else
+      curl -fsSL "$RAW/$relative_path" -o "$destination"
+    fi
+  }
+
+  fetch_file codex/AGENTS-poebati.md "$stage/section.md"
+  for f in vorbular.md scenariuri.md ontologie.md; do
+    fetch_file "skills/poebati/references/$f" "$stage/$f"
+  done
+fi
+
+python3 - "$CODEX_DIR" "$MODE" "$stage" "$REMINDER" <<'PY'
+import json
+from pathlib import Path
+import re
+import sys
+
+profile = Path(sys.argv[1])
+mode = sys.argv[2]
+stage = Path(sys.argv[3])
+reminder = sys.argv[4]
+
+agents = profile / "AGENTS.md"
+hooks_path = profile / "hooks.json"
+text = agents.read_text(encoding="utf-8-sig") if agents.exists() else ""
+data = json.loads(hooks_path.read_text(encoding="utf-8-sig")) if hooks_path.exists() else {}
+
+start = "<!-- poebati:start -->"
+end = "<!-- poebati:end -->"
+section_pattern = re.compile(r"(?ms)^" + re.escape(start) + r"\n.*?^" + re.escape(end) + r"(?:\n|$)")
+sections = list(section_pattern.finditer(text))
+if text.count(start) != len(sections) or text.count(end) != len(sections) or len(sections) > 1:
+    raise SystemExit("Marcaje Poebati incomplete sau duplicate în AGENTS.md.")
+
+if mode == "install":
+    section = (stage / "section.md").read_text(encoding="utf-8").strip() + "\n"
+    separator = "\n" if text and not text.endswith("\n") else ""
+    updated = section_pattern.sub(lambda _: section, text) if sections else text + separator + section
+    groups = data.setdefault("hooks", {}).setdefault("UserPromptSubmit", [])
+    if not any(hook.get("command") == reminder for group in groups for hook in group.get("hooks", [])):
+        groups.append({"hooks": [{"type": "command", "command": reminder, "timeout": 5}]})
+    (stage / "AGENTS.md").write_text(updated, encoding="utf-8")
+    (stage / "hooks.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+else:
+    groups = data.get("hooks", {}).get("UserPromptSubmit", [])
+    kept_groups = []
+    removed = False
+    for group in groups:
+        handlers = group.get("hooks", [])
+        kept_handlers = [hook for hook in handlers if hook.get("command") != reminder]
+        if len(kept_handlers) == len(handlers):
+            kept_groups.append(group)
+        else:
+            removed = True
+            if kept_handlers:
+                kept_groups.append({**group, "hooks": kept_handlers})
+
+    if sections:
+        agents.write_text(section_pattern.sub("", text), encoding="utf-8")
+    if removed:
+        data["hooks"]["UserPromptSubmit"] = kept_groups
+        hooks_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 PY
+
+if [ "$MODE" = --uninstall ]; then
+  echo "Stilul Poebati și hook-ul său au fost dezactivate. Repornește Codex."
   exit 0
 fi
 
 mkdir -p "$CODEX_DIR/poebati/references"
-
-TMP_SECTION=$(mktemp)
-if [ -f "$(dirname "${BASH_SOURCE[0]:-/dev/null}")/codex/AGENTS-poebati.md" ]; then
-  SELF_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-  cp "$SELF_DIR/codex/AGENTS-poebati.md" "$TMP_SECTION"
-  for f in vorbular.md scenariuri.md ontologie.md; do
-    cp "$SELF_DIR/skills/poebati/references/$f" "$CODEX_DIR/poebati/references/$f"
-  done
-else
-  curl -fsSL "$RAW/codex/AGENTS-poebati.md" -o "$TMP_SECTION"
-  for f in vorbular.md scenariuri.md ontologie.md; do
-    curl -fsSL "$RAW/skills/poebati/references/$f" -o "$CODEX_DIR/poebati/references/$f"
-  done
-fi
-
-python3 - "$CODEX_DIR" "$TMP_SECTION" "$REMINDER" <<'PY'
-import json, os, re, sys
-codex, section_path, reminder_cmd = sys.argv[1], sys.argv[2], sys.argv[3]
-section = open(section_path).read().strip()
-
-# AGENTS.md: înlocuiește secțiunea dintre marcaje sau adaugă la sfîrșit.
-agents = os.path.join(codex, "AGENTS.md")
-text = open(agents).read() if os.path.exists(agents) else ""
-if "<!-- poebati:start -->" in text:
-    text = re.sub(r"<!-- poebati:start -->.*?<!-- poebati:end -->", section, text, flags=re.S)
-else:
-    text = (text.rstrip() + "\n\n" if text.strip() else "") + section + "\n"
-open(agents, "w").write(text)
-
-# hooks.json: adaugă idempotent hook-ul UserPromptSubmit.
-hooks_path = os.path.join(codex, "hooks.json")
-data = {}
-if os.path.exists(hooks_path):
-    data = json.load(open(hooks_path))
-ups = data.setdefault("hooks", {}).setdefault("UserPromptSubmit", [])
-already = any("Poebati style is active" in h.get("command", "")
-              for g in ups for h in g.get("hooks", []))
-if not already:
-    ups.append({"hooks": [{"type": "command", "command": reminder_cmd, "timeout": 5}]})
-json.dump(data, open(hooks_path, "w"), indent=2, ensure_ascii=False)
-with open(hooks_path, "a") as f:
-    f.write("\n")
-print("Secțiunea Poebati în", agents)
-print("Hook-ul pe fiecare tură în", hooks_path)
-PY
-
-rm -f "$TMP_SECTION"
-echo "Gata. Repornește codex — și o să vorbească pe limba noastră."
+for f in vorbular.md scenariuri.md ontologie.md; do
+  cp "$stage/$f" "$CODEX_DIR/poebati/references/$f"
+done
+cp "$stage/AGENTS.md" "$CODEX_DIR/AGENTS.md"
+cp "$stage/hooks.json" "$CODEX_DIR/hooks.json"
+echo "Stilul Poebati a fost instalat. Deschide o sesiune Codex nouă și verifică /hooks."

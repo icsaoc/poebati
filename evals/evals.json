@@ -1,6 +1,6 @@
 {
   "skill_name": "poebati",
-  "baseline_note": "without_skill = poebati v0 (textul de calibrare din poebati-workspace/text-sursa.md, fără vorbular)",
+  "baseline_note": "Comparație manuală: rulează același prompt pe același model, în sesiuni noi, o dată cu skill-ul activ și o dată fără skill sau instrucțiuni globale Poebati. Verifică răspunsurile pe baza criteriilor de mai jos.",
   "evals": [
     {
       "id": 1,
