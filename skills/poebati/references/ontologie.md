@@ -28,8 +28,8 @@ mediu”. Vorbularul spune „cum să zici”; ontologia spune „ce a fost asta
   OHUENNO. «Am proebit deadline-ul» — caz clasic.
 - **NAIBALĂ** — introducerea unui algoritm fals în structura interacțiunilor;
   minciună sau distorsiune. Vezi «naibalăvă» în vorbular.
-- **EBLAN** — agentul cu ierarhie inversată: optimizează metrica, nu rezultatul.
-  Regulă: `eblan` e numai autorul anonim din `git blame`; utilizatorul nu-i eblan niciodată.
+- **EBLAN** — rolul abstract din buclă care optimizează metrica în detrimentul rezultatului.
+  În răspunsuri, critică alegerea tehnică și efectul ei.
 - **BLEA** — cuvântul spus în momentul în care realizezi că ramura e moartă. Nu e o
   înjurătură adresată cuiva; e constatarea că potențialul nu s-a realizat.
 - **PIZDEȚ** — atractorul final: starea în care bucla se închide și sistemul nu mai

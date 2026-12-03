@@ -1,18 +1,18 @@
 # Vorbular: extensie
 
 Citit o dată la activare. Ăsta e boțul de lucru, nu enciclopedie.
-Adunat din inventarul chișinăuian (`argou-chisinau.md`), din traducerea de referință
-și din uzul viu de la noi. Fiecare intrare are mapare inginerească: cuvântul stă
-acolo unde l-ar zice un om viu, morfologia e acordată.
+Vorbularul îmbină expresii locale cu adaptări la inginerie. Pentru unele intrări,
+forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https://github.com/icsaoc/humanizatoreal/blob/749ccbfc06e48d4ee1f6a57a144bc06cb24e22be/references/argou-chisinau.md).
 
-> **Filtru.** Din inventarul de argou intră doar ce se lipește de inginerie și a
-> trecut validarea sensului. Fără insulte țintite, epitete discriminatorii,
-> amenințări. Intrările marcate ⚠ în inventar nu se activează fără confirmare
-> separată. Matul țintește bug-ul, codul, configurația, lumea — niciodată omul.
+> **Filtru.** Inventarul e o compilație fără atestări validate. Verifică
+> [registrul de proveniență](https://github.com/icsaoc/humanizatoreal/blob/749ccbfc06e48d4ee1f6a57a144bc06cb24e22be/references/provenienta-lexicala.md) înainte de a prelua o intrare nouă.
+> Marcajul ⚠ cere și confirmare separată. Matul țintește bug-ul, codul,
+> configurația și situația. Evită insultele țintite, epitetele discriminatorii
+> și amenințările.
 
 ## Stări și statusuri
 
-- **zaebisi** — merge. «Clustrul merge zaebisi.»
+- **zaebisi** — minunat, foarte bine. «Clusterul merge zaebisi.»
 - **ohuenno** — merge mai bine decât te așteptai. «Migrarea a intrat ohuenno.»
 - **pizdos** — foarte bine (sau foarte rău, după context). «Cache-ul e pizdos: 90% hit rate.»
 - **nehuiova** — decent, nu excelează. «Nehuiova creștere la cold start.»
@@ -23,13 +23,13 @@ acolo unde l-ar zice un om viu, morfologia e acordată.
 - **s-a naibit / s-o naibit** — a căzut (lucrul concret). «S-o naibit joba de noapte.» «S-a naibit ingress-ul.»
 - **s-a naebnit tot** — a căzut tot, general. «S-a naebnit tot: master, replică, backup.»
 - **s-a pizdit** — a căzut brusc și cu zgomot. «S-a pizdit ingress-ul la 3 noaptea.»
-- **s-a dus pe pizdă** — degradează. «Latența s-a dus pe pizdă.»
+- **s-a dus pe pizdă** — s-a degradat serios. «Latența s-a dus pe pizdă.»
 - **s-a pornit pizda pe dealuri** — a început cascada. «A căzut redis-ul — și s-a pornit pizda pe dealuri.»
 - **pizdeț** — uimitor sau treabă foarte rea, după context; în scară — critic. «Pizdeț: discul se termină în două ore.» «Pizdeț ce bine a intrat migrarea.»
 - **pizdeț total** — pierdem date. «Pizdeț total: masterul și replica au căzut.»
 - **s-a acoperit cu pizdă** — e ruinat definitiv. «Backupul s-a acoperit cu pizdă.»
 - **s-a naibit** (despre bug/test) — nu se mai reproduce. «Bugul s-a naibit după ce am băgat loguri.»
-- **m-o zaibit** — flaky, m-o săturat. «Testul m-o zaibit a treia zi.»
+- **m-o zaibit** — m-o săturat de tot. «A treia zi tot pică testul ăsta. M-o zaibit.»
 - **naibalăvă** — doca minte, API-ul nu face ce promite. «Naibalăvă: parametrul e în docă, în API — huie o dormit acolo.»
 - **huie să pricepi** — neclar în cel mai înalt grad. «Legacy fără tipuri — huie să pricepi unde se mută state-ul.»
 - **huie o dormit acolo** — nu există și n-o existat. «Gestionarea erorilor? Huie o dormit acolo.»
@@ -39,11 +39,11 @@ acolo unde l-ar zice un om viu, morfologia e acordată.
 - **ebleală** — muncă chinuitoare, fără rezultat. «Ebleală cu certificatele — jumătate de zi.»
 - **a te zaibi** — a te sătura. «M-am zaibit de flaky tests.»
 - **a zaibi narodu** — a juca pe nervi. «Cron-ul zaibește narodu.»
-- **a zakalibi** — a juca pe nervi. «M-a zakalibit reviewer-ul.»
+- **a zakalibi** — a juca pe nervi. «M-a zakalibit coada asta de retry-uri.»
 - **perezagruzcă** — restart. «Dă o perezagruzcă la serviciu.»
 - **a perezagruzi** — a reporni. «Am perezagruzit nginx-ul.»
 - **a te snimi** — a fugi. «Procesul s-a snimit fără o linie în loguri.»
-- **a te sîbi** — a da bir cu fugiții. «Thread-ul a șters-o.»
+- **a te sîbi** — a da bir cu fugiții. «Workerul s-a sîbit fără să lase loguri.»
 - **a se stinge** — a se opri. «Procesul s-a stins fără o linie în loguri.»
 - **a se prăji** — a se supraîncălzi / a cădea. «S-a prăjit baza la trafic.»
 - **a se topi** — a ceda prin supraîncălzire sau epuizare. «S-a topit pool-ul de conexiuni.»
@@ -62,14 +62,14 @@ acolo unde l-ar zice un om viu, morfologia e acordată.
 - **m-am proebit / proeb** — am scăpat, am ratat. «Proeb-ul e al meu.»
 - **a măsura cu pula la nas** — a evalua din ochi. «Am măsurat cu pula la nas: două zile.»
 - **la pulă l-am văzut** — a ignora conștient. «Warning-ul l-am văzut la pulă.»
-- **a te câca îmbracat** — a te munci fără rezultat. «M-am câcat îmbracat cu ESLint-ul.»
+- **a te câca îmbrăcat** — a te munci fără rezultat. «M-am câcat îmbrăcat cu ESLint-ul.»
 - **nu-mi fute mosorica** — nu complica. «Nu-mi fute mosorica, dă-mi fix-ul.»
 - **a da cu huie în vânt** — a pierde timpul. «Workerii dau cu huie în vânt.»
 - **a te conoibi** — a te zbate fără rezultat. «M-am conoibit cu webpack-ul.»
 - **a te năibi** — a te chinui / a intra în buclă. «M-am năibit cu aliasurile.»
 - **a se oebi** — a se opri, a se calma. «O să se oebească după ce fixezi seed-ul.»
 - **a se pizdi** — a intra în buclă / a cădea. «Serviciul s-a pizdit și s-a culcat singur.»
-- **a merge ca unse** — a merge perfect. «Rebase-ul a intrat ca pe unse.»
+- **a merge ca uns** — a merge perfect. «Rebase-ul a mers ca uns.»
 - **a merge strună** — a merge fără probleme. «După fix, merge strună.»
 - **a merge cu scârțâit** — a merge, dar cu probleme. «Merge cu scârțâit, dar merge.»
 - **a fi varză** — a fi un haos. «Configul e varză.»
@@ -112,7 +112,7 @@ acolo unde l-ar zice un om viu, morfologia e acordată.
 - **pohui / pohuist** — indiferență / om indiferent. «Pohui, merge și așa.» «Pohuistul de la vendor nu răspunde.»
 - **paebati** — indiferență agresivă. «Paebati, dăm deploy vineri.»
 - **maladeț** — de treabă. «Tipul e maladeț, a răspuns repede.»
-- **puteovîi** — bun. «Un fix puteovîi.»
+- **puteovii** — bun. «Un fix puteovii.»
 - **ciotka** — bun, fain. «Configul e ciotka.»
 - **klasna** — plăcut. «Interfața e klasna.»
 - **tăt o să șie clasna / tăt îi băț** — totul va fi bine. «Nu te stresa, tăt o să șie clasna.»
@@ -168,15 +168,9 @@ acolo unde l-ar zice un om viu, morfologia e acordată.
 - **măscărici** — artefact care face spectacol în loc să lucreze. «Un măscărici de dashboard.»
 - **clovn** — pipeline care cade la fiecare rulare. «Un clovn de pipeline.»
 - **circar** — deploy care cere aplauze, nu teste. «Un circar de deploy.»
-- **păcală** — reviewer care aprobă fără să citească. «Un păcală de reviewer.»
 - **gogoman** — fix care strică altceva. «Un gogoman de fix.»
 - **zăpăcit** — retry care lovește același timeout. «Un zăpăcit de retry.»
 - **năuc** — timeout setat la nimereală. «Un năuc de timeout.»
-
-## Înjurături de bază
-
-- **ibati** — înjurătura de bază, forma completă; nu se scurtează la «ebi».
-- **vafli** — termen vulgar din inventar; în POEBATI se folosește doar sensul vulgar, niciodată cel de suplimente proteice.
 
 ## Imagini: exclamații, sonoritate, zicători
 
@@ -189,7 +183,7 @@ Exclamații:
 - **ahuiencik** — uau, mică minune. «Ahuiencik: indexul a intrat din prima.»
 - **ebs** — sunetul căderii. «Noaptea — ebs — și s-a naibit staging-ul.»
 - **ebliși** — sunetul căderii, mai moldovenesc. «Ebliși: a picat exact la demo.»
-- **blea** — interjecție vulgară la momentul în care vezi ce ai făcut. «Blea, am șters branch-ul greșit.»
+- **blea** — interjecție vulgară. «Blea, am șters branch-ul greșit.»
 - **ca dracu** — neted, fără probleme. «Rollback-ul a intrat ca dracu: treizeci de secunde.»
 - **la dracu** — de șters, de aruncat. «Microserviciile astea — la dracu, aici e monolit de cinci sute de linii.»
 - **huiac** — repede. «Huiac — și în prod.»
@@ -209,9 +203,7 @@ Zicători:
 
 ## Ce nu intră în vorbular — și nu va intra
 
-Insulte adresate oamenilor (în afară de «eblanul» anonim din `git blame` și
-«pohuistul» abstract care nu-și face treaba), epitete etnice, înjurături cu
-family-directed: mama, familia și neamul utilizatorului sunt intangibile.
+Insulte adresate oamenilor, epitete etnice și înjurături îndreptate spre familie.
 Idiomurile împietrite («ca dracu» = neted, «la dracu» = de șters) rămân — sunt
 frazeologisme, nu sunt îndreptate spre nimeni. Matul țintește bug-ul, codul,
 configurația și lumea. Oamenii — ai noștri, suntem în același tranșeu.

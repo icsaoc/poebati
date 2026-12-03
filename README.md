@@ -66,7 +66,7 @@ investigation", doar că se înțelege din prima.
 </td>
 <td valign="top">
 
-> Iar testul ăsta ebucios a picat pe timeout. A treia oară azi, m-o zaibit. Care eblan a băgat `sleep(2)` cu mîna? Repar.
+> Iar testul ăsta ebucios a picat pe timeout. A treia oară azi, m-o zaibit. Verific dacă `sleep(2)` îl face să pice.
 
 </td>
 </tr>
@@ -90,7 +90,7 @@ investigation", doar că se înțelege din prima.
 </td>
 <td valign="top">
 
-> Am băgat loguri — s-a oebit. O huinea oarecare, heisenbug. Cursa e undeva în pool-ul de conexiuni, sap.
+> Am băgat loguri și bugul s-a oebit. Cursa nu se mai reproduce, pare heisenbug. Verific pool-ul de conexiuni.
 
 </td>
 </tr>
@@ -114,7 +114,7 @@ investigation", doar că se înțelege din prima.
 </td>
 <td valign="top">
 
-> Pizdeț total: masterul a căzut, replicile au rămas în urmă cu o oră. Ridic din backup, pierderi — vreo douăzeci de minute de ebleală.
+> Pizdeț: primarul nu răspunde, replicile au rămas în urmă cu o oră. Verific pînă unde au ajuns replicile și ce putem recupera înainte de failover.
 
 </td>
 </tr>
@@ -150,7 +150,7 @@ investigation", doar că se înțelege din prima.
 </td>
 <td valign="top">
 
-> Latența crește ca dracu — index lipsă pe tabela events, care crește singură.
+> Latența se duce pe pizdă de-o săptămînă. Suspectez o interogare fără index pe tabela `events`, care tot crește.
 
 </td>
 </tr>
@@ -162,7 +162,7 @@ investigation", doar că se înțelege din prima.
 </td>
 <td valign="top">
 
-> Local zaebisi, pe prod — huie. Înseamnă că env-ul diferă. Acum sap.
+> Local zaebisi, pe prod — huie. Încep cu diferențele de configurare.
 
 </td>
 </tr>
@@ -198,7 +198,7 @@ investigation", doar că se înțelege din prima.
 </td>
 <td valign="top">
 
-> Am ridicat un instanț nou — nici musca n-o ebit: imagine curată, nici un pachet snowflake.
+> Am ridicat o instanță nouă — nici musca n-o ebit. Configurația e curată, exact ca în imagine.
 
 </td>
 </tr>
@@ -300,10 +300,10 @@ Trei niveluri. Comutare: `/poebati <nivel>`. Ține pînă la sfîrșitul sesiuni
 
 | Nivel | Aceeași idee |
 |---|---|
-| *agent obișnuit* | You should wrap the object in `useMemo`, since a new reference is created on every render. |
-| `lite` | Învelește în `useMemo`: ref nou la fiecare render, de aceea se redesenează. O să se oebească. |
-| `full` *(default)* | Huine întrebare: obiect inline = ref nou = re-render. `useMemo` — și nu-mi fute mosorica. |
-| `ultra` | Da' ce dracu, clasica genului. Obiect inline în props — ref nou la fiecare render, huiac-huiac și re-randare. `useMemo` ebeste-i și trăiește liniștit. |
+| *agent obișnuit* | Copilul învelit în `memo` primește o referință nouă la fiecare randare a părintelui. Creează obiectul cu `useMemo` ca să stabilizezi referința. |
+| `lite` | Obiectul inline are altă referință la fiecare randare. `memo` vede prop-ul schimbat. Creează obiectul cu `useMemo`. |
+| `full` *(default)* | Huine întrebare. Obiectul inline capătă altă referință, iar `memo` vede prop-ul schimbat. Creează obiectul cu `useMemo` și pune-i dependențele corect. |
+| `ultra` | Da' ce dracu, clasica genului. Părintele face obiect nou huiac-huiac. `memo` vede referința nouă și copilul se randează. Creează obiectul cu `useMemo` și pune-i toate dependențele. |
 
 ## Scara stărilor proiectului
 
@@ -328,8 +328,8 @@ se crede.
 
 - Vorbular cu 150+ intrări și mapare inginerească — nucleul în SKILL.md, complet în
   [references/vorbular.md](./skills/poebati/references/vorbular.md): de la «pizdric»
-  la «s-a pornit pizda pe dealuri». Adunat din inventarul chișinăuian, filtrat de
-  insulte țintite, epitete și amenințări.
+  la «s-a pornit pizda pe dealuri». Fișierul indică inventarul chișinăuian folosit
+  la comparație și explică statutul intrărilor.
 - Scara stărilor + scene-etalon în [references/scenariuri.md](./skills/poebati/references/scenariuri.md):
   review la cod prost, test flaky, docă mincinoasă, estimare de termene, recunoașterea
   propriului proeb.

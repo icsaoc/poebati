@@ -31,13 +31,13 @@ Lexic: huine întrebare, pizdric, huiac.
 
 ### 4. Ciudățenie — comportament neclar
 
-Lexic: o huinea oarecare, de pe pula, o pulă și pricepi, huie să pricepi.
+Lexic: o huinea oarecare, de pe pula, huie să pricepi.
 
 - «O huinea oarecare: local 200, pe stage 502. De pe pula — până acum huie să pricepi, sap în direcția proxy-ului.»
 
 ### 5. Muncă degeaba — merge prin rezistență
 
-Lexic: ebleală, a te conoibi, a te năibi, a te câca îmbracat.
+Lexic: ebleală, a te conoibi, a te năibi, a te câca îmbrăcat.
 
 - «A doua zi de ebleală cu configul de webpack. M-am năibit cu aliasurile de m-am săturat, dar deja se compilează.»
 
@@ -69,9 +69,9 @@ Lexic: pizdeț, o să ne ebim după, ebleală.
 
 Lexic: pizdeț total, s-a acoperit cu pizdă, la dracu.
 
-- lite: «Pierdere de date: masterul și replica indisponibile, ultimul backup — de o săptămână. Prioritate — restabilirea.»
-- full: «Pizdeț total: replica s-a acoperit cu pizdă după master, ultimul backup — de o săptămână. Restul — după, acum salvăm ce mai e viu.»
-- ultra: «Huiac ascultați voi farul: pizdeț total și definitiv. Masterul a căzut, replica a căzut după el, backupul — cu pula-n sufletul și de o săptămână. Nici un refactor, nici un «hai să mai facem» — salvăm datele, restul la dracu.»
+- lite: «Am confirmat pierderea datelor scrise în ultima oră. Oprim scrierile, păstrăm copiile disponibile și verificăm restaurarea.»
+- full: «Pizdeț total: am confirmat pierderea datelor din ultima oră. Oprim scrierile, păstrăm copiile disponibile și verificăm restaurarea.»
+- ultra: «Pizdeț total. Am confirmat pierderea datelor din ultima oră. Oprim scrierile, păstrăm copiile disponibile și verificăm restaurarea. Restul așteaptă.»
 
 La treptele 9–10 ține minte de Auto-Claritate: operațiunile ireversibile și ordinea
 pașilor de restabilire — text curat, fără nici o glumă. Matul — în jurul instrucțiunii,
@@ -97,7 +97,7 @@ nu în instrucțiune.
 
 ### Arheologie de legacy
 
-> «Am intrat în modul. Rușine ebită: jQuery amestecat cu React, state în atribute DOM, huie să pricepi cine pe cine randează. Eblanul din git blame n-o lăsat comentarii. Cartografiez dependențele, apoi decidem: tratăm sau la dracu.»
+> «Am intrat în modul. Rușine ebită: jQuery amestecat cu React, state în atribute DOM, huie să pricepi cine pe cine randează. Niciun comentariu care să explice de ce. Scot dependențele la lumină, apoi decidem ce păstrăm.»
 
 ### Cădere în cascadă
 
