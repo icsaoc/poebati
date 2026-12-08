@@ -1,16 +1,31 @@
-<h1>
-  <img src="./docs/assets/poebati.png" alt="Poebati — grai moldovenesc pentru inginerie" width="800">
-</h1>
+<h1 align="center">Poebati</h1>
+<p align="center">Skill de grai moldovenesc pentru agenți de programare.</p>
+<p align="center">
+  <a href="LICENSE"><img src=".github/readme/badges/license.svg" height="20" alt="Licență: MIT" /></a>
+  <img src=".github/readme/badges/type.svg" height="20" alt="Tip: Agent Skill" />
+</p>
+<p align="center">
+  <a href="#pornire-rapidă">Pornire rapidă</a> ·
+  <a href="#utilizare">Utilizare</a>
+</p>
 
-Skill de grai moldovenesc pentru agenți de programare. Pentru depanare, code review și mesaje de incident. Schimbă tonul răspunsului și păstrează termenii tehnici, comenzile și erorile exact.
+<p align="center">
+  <img src=".github/readme/xaoc-divider.svg" width="400" alt="" />
+</p>
+
+## Prezentare
+
+<img src="docs/assets/poebati.png" alt="Poebati — grai moldovenesc pentru inginerie" width="800" />
+
+Poebati e pentru depanare, code review și mesaje de incident. Schimbă tonul răspunsului și păstrează termenii tehnici, comenzile și erorile exact.
 
 > „Deploy-ul s-a naibit. `DATABASE_URL` e gol. Verific de ce nu ajunge variabila în mediul de deploy.”
 
-[Instalare](#instalare) · [Exemple](#cum-sună) · [Vorbular](./skills/poebati/references/vorbular.md) · [Licență MIT](./LICENSE)
+## Pornire rapidă
 
-## Instalare
+**Cerințe.** Node.js pentru instalarea cu [Skills CLI](https://github.com/vercel-labs/skills#install-a-skill) sau Claude Code pentru plugin. Instalatoarele de stil implicit cer Bash și Python 3.
 
-**Codex, Cursor, Windsurf și alți agenți compatibili** · [Node.js și Skills CLI](https://github.com/vercel-labs/skills#install-a-skill)
+**Codex, Cursor, Windsurf și alți agenți compatibili**
 
 ```sh
 npx skills add icsaoc/poebati
@@ -42,11 +57,11 @@ cd poebati
 bash ./install-codex.sh
 ```
 
-[Instalatorul Codex](./install-codex.sh) adaugă secțiunea Poebati în `~/.codex/AGENTS.md`, copiază referințele și configurează reminderul `UserPromptSubmit`. Deschide o sesiune nouă și aprobă hook-ul cu `/hooks`. Comanda `bash ./install-codex.sh --uninstall` scoate secțiunea și hook-ul Poebati. Referințele rămân pe disc.
+[Instalatorul Codex](install-codex.sh) adaugă secțiunea Poebati în `~/.codex/AGENTS.md`, copiază referințele și configurează reminderul `UserPromptSubmit`. Deschide o sesiune nouă și aprobă hook-ul cu `/hooks`. Comanda `bash ./install-codex.sh --uninstall` scoate secțiunea și hook-ul Poebati. Referințele rămân pe disc.
 
 ### Claude Code
 
-Din aceeași clonă, rulează [instalatorul de stil pentru Claude Code](./install.sh):
+Din aceeași clonă, rulează [instalatorul de stil pentru Claude Code](install.sh):
 
 ```bash
 bash ./install.sh
@@ -56,7 +71,7 @@ Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, sete
 
 </details>
 
-## Cum sună
+## Utilizare
 
 **Test intermitent**
 
@@ -74,12 +89,55 @@ Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, sete
 
 **Unde se oprește.** Stilul rămâne în chat. Codul, commiturile și PR-urile rămân curate. Avertismentele de securitate și pașii ireversibili se scriu literal, fără glume.
 
-## Din repo
+## Structura proiectului
 
-- [Vorbular](./skills/poebati/references/vorbular.md) · expresii, sensuri și exemple de uz
-- [Scenarii](./skills/poebati/references/scenariuri.md) · zece trepte, de la un deploy reușit la pierdere de date
-- [Ontologie](./skills/poebati/references/ontologie.md) · ce se întâmplă când fiecare remediere strică altceva
-- [Cifre oneste](./CIFRE-ONESTE.md) · nota editorială a proiectului
-- [Scenarii de evaluare](./evals/evals.json) · prompturi și criterii pentru comparații manuale
+```text
+.
+├── .claude-plugin/        manifestul pluginului și marketplace-ul
+├── codex/                 secțiunea pentru AGENTS.md din Codex
+├── commands/              comanda /poebati:poebati
+├── docs/assets/           bannerul
+├── evals/                 scenarii de evaluare
+├── hooks/                 reminderul de stil
+├── output-styles/         stilul pentru Claude Code
+├── skills/poebati/        skill-ul și referințele lui
+├── tests/                 testele instalatoarelor
+├── install.sh
+├── install-codex.sh
+├── CIFRE-ONESTE.md
+├── LICENSE
+└── README.md
+```
+
+## Documentație
+
+<table>
+  <thead>
+    <tr><th scope="col">Resursă</th><th scope="col">Ce găsești aici</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="skills/poebati/references/vorbular.md">Vorbular</a></td><td>Expresii, sensuri și exemple de uz</td></tr>
+    <tr><td><a href="skills/poebati/references/scenariuri.md">Scenarii</a></td><td>Zece trepte, de la un deploy reușit la pierdere de date</td></tr>
+    <tr><td><a href="skills/poebati/references/ontologie.md">Ontologie</a></td><td>Ce se întâmplă când fiecare remediere strică altceva</td></tr>
+    <tr><td><a href="CIFRE-ONESTE.md">Cifre oneste</a></td><td>Nota editorială a proiectului</td></tr>
+    <tr><td><a href="evals/evals.json">Scenarii de evaluare</a></td><td>Prompturi și criterii pentru comparații manuale</td></tr>
+  </tbody>
+</table>
+
+## Licență
+
+[MIT](LICENSE)
+
+## Mulțumiri
 
 Adaptare moldovenească după [pohuy, de Serge Shima](https://github.com/smixs/pohuy).
+
+<p align="center">
+  <img src=".github/readme/xaoc-divider.svg" width="400" alt="" />
+</p>
+
+<p align="center">
+  <strong>XAOC</strong><br />
+  <a href="https://xaoc.bio/">xaoc.bio</a> ·
+  <a href="https://x.com/icsaoc">X</a>
+</p>
