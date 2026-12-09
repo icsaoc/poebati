@@ -83,7 +83,7 @@ Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, sete
 
 **Incident în producție**
 
-> „Pizdeț. Primarul nu răspunde, iar replica e cu o oră în urmă. Verific până unde a aplicat replica scrierile, apoi decidem dacă facem failover.”
+> „Pizdeț. Nodul primar nu răspunde, iar replica e cu o oră în urmă. Verific până unde a aplicat replica scrierile, apoi decidem dacă facem failover.”
 
 **Calibru.** `lite` folosește argou doar la statusuri. `full` e implicit. `ultra` folosește mai multe idiomuri. Specifică nivelul la activare, de exemplu `$poebati lite` în Codex sau `/poebati:poebati lite` în Claude Code.
 

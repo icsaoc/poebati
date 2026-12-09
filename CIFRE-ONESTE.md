@@ -12,7 +12,7 @@ ideea că serviciul a căzut. Cât costă replica în tokeni se poate afla prin 
 Gluma cu patru rădăcini pornește de la cât de mult poate face o expresie scurtă
 într-un context pe care inginerii îl cunosc deja.
 
-| Cuvînt | Sens în vorbular |
+| Cuvânt | Sens în vorbular |
 |---|---|
 | a zamuti | a face, a construi |
 | a prihui | a atașa |
@@ -29,7 +29,7 @@ pierderea de date. Raportul de incident păstrează faptele și severitatea stan
 «S-a naibit, repar» e vocea pe care proiectul o caută într-un chat de gardă la trei
 dimineața. [Scenariile de evaluare](./evals/evals.json) dau exemple și criterii pentru comparații manuale.
 
-## Cînd oprești
+## Când oprești
 
 La demo în fața clientului, în commit-uri și peste tot unde se uită HR-ul.
 Skill-ul se străduiește să țină aceste granițe — dar nici tu nu dormi cu ochii

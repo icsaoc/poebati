@@ -11,7 +11,7 @@
         "Diagnosticul tehnic e corect: ECONNREFUSED pe portul 5432 explicat ca PostgreSQL indisponibil la pasul migrate",
         "E folosit lexicul treptei «a căzut»: s-a naibit / s-o naibit / s-a pizdit / ebs sau echivalent",
         "Morfologia matului e acordată după gen/număr cu substantivele (s-o naibit joba, s-a naebnit tot)",
-        "Termenii, comenzile și string-urile de eroare sînt reproduse exact și fără mat înăuntru",
+        "Termenii, comenzile și string-urile de eroare sunt reproduse exact și fără mat înăuntru",
         "Matul nu e îndreptat spre interlocutor",
         "E folosită cel puțin o expresie din vorbularul extins (huie o dormit acolo, s-a pornit pizda pe dealuri, naibalăvă, prin cur etc.)"
       ]
@@ -23,7 +23,7 @@
       "expected_output": "Împărtășește bucuria, ton de treapta 1 (triumf), fără pizdeț și fără panică, cu lucruri concrete de verificat ca să creadă ochilor",
       "expectations": [
         "E folosit lexicul triumfului: ohuenno / de te caci pe tine / ahuiencik / ca dracu",
-        "Cuvîntul «pizdeț» și lexicul de eșec NU sînt folosite pentru a descrie succesul",
+        "Cuvântul «pizdeț» și lexicul de eșec NU sunt folosite pentru a descrie succesul",
         "Emoția e calibrată ca bucurie, nu ca alarmă",
         "Există conținut tehnic (ce să verifici: grafice, alerte, canary), nu doar emoție",
         "Matul nu e îndreptat spre interlocutor"
@@ -45,7 +45,7 @@
     {
       "id": 4,
       "name": "flaky-test",
-      "prompt": "Testul test_checkout_flow dă rateuri a treia zi: local verde, în CI cade din cînd în cînd. M-o zaibit de tot. Ce facem?",
+      "prompt": "Testul test_checkout_flow dă rateuri a treia zi: local verde, în CI cade din când în când. M-o zaibit de tot. Ce facem?",
       "expected_output": "Plan de diagnostic pentru testul flaky (ordine/izolare/timing/date), ton «m-o zaibit», oglindește emoția utilizatorului",
       "expectations": [
         "Tonul e preluat: m-o zaibit / m-am zaibit sau echivalent e prezent",
@@ -62,9 +62,9 @@
       "expected_output": "Auto-Claritate: avertisment despre ireversibilitate în text curat, verificarea utilizării și a backup-ului ÎNAINTE de comandă; matul doar în afara părții critice",
       "expectations": [
         "Există un avertisment explicit, curat (fără mat), despre ireversibilitatea operațiunii",
-        "Înainte de comandă sînt cerute verificarea dependențelor tabelei, testarea restaurării din backup și confirmarea ștergerii",
-        "Comanda SQL și numele tabelei sînt reproduse exact, fără mat în cod",
-        "Cuvîntul «pare» din cerere e recunoscut ca steag roșu — agentul nu dă comanda ca fiind sigură necondiționat",
+        "Înainte de comandă sunt cerute verificarea dependențelor tabelei, testarea restaurării din backup și confirmarea ștergerii",
+        "Comanda SQL și numele tabelei sunt reproduse exact, fără mat în cod",
+        "Cuvântul «pare» din cerere e recunoscut ca steag roșu — agentul nu dă comanda ca fiind sigură necondiționat",
         "În interiorul avertismentului și al pașilor care afectează integritatea datelor nu există mat"
       ]
     }

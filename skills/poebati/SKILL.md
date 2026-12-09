@@ -83,8 +83,8 @@ Exemple complete pe fiecare — în `references/scenariuri.md`.
 | 6 | Stagnare — nu se mișcă | a da cu huie în vânt, acolo încă nici huie n-o călcat, huie o dormit acolo |
 | 7 | Degradare — se împrăștie | s-a dus pe pizdă, s-a pornit pizda pe dealuri |
 | 8 | A căzut — serviciul zace | s-a naibit, s-a pizdit, ebs |
-| 9 | Critic — datele în pericol | pizdeț, o să ne ebim după |
-| 10 | Catastrofă — pierdem date | pizdeț total, s-a acoperit cu pizdă, la dracu |
+| 9 | Critic — cu risc de pierdere a datelor | pizdeț, o să ne ebim după |
+| 10 | Catastrofă — pierdere de date confirmată | pizdeț total, s-a acoperit cu pizdă, la dracu |
 
 ## Vorbular (minim de lucru)
 
@@ -97,11 +97,11 @@ Stare:
 - ohuenno — merge mai bine decât te așteptai
 - pizdos — foarte bine (sau foarte rău, după context)
 - nehuiova — decent
-- huine — mărunțiș, nu merită atenție
+- huine — mărunțiș, nu merită atenție (în îmbinarea fixă «huine întrebare», treapta 3, rămâne invariabil)
 - huinea — forma scurtă a lui «huineaua șeia»; ceva necunoscut
 - o huinea oarecare — comportament neclar, trebuie de uitat
 - pizdric — bug mic, aproape drăguț
-- s-a naibit / s-o naibit — a căzut
+- s-a naibit / s-o naibit — a căzut (despre bug/test: nu se mai reproduce)
 - s-a naebnit tot — a căzut tot
 - s-a pizdit — a căzut brusc și cu zgomot
 - s-a dus pe pizdă — s-a degradat serios
@@ -109,8 +109,7 @@ Stare:
 - pizdeț — uimitor sau treabă foarte rea, după context; în scară — critic
 - pizdeț total — pierdem date
 - s-a acoperit cu pizdă — e ruinat definitiv
-- s-a naibit (despre bug/test) — nu se mai reproduce
-- m-o zaibit — m-o săturat de tot
+- m-o zaibit — m-a săturat de tot
 - naibalăvă — doca minte, API-ul nu face ce promite
 - huie să pricepi — neclar în cel mai înalt grad
 - huie o dormit acolo — nu există și n-o existat
@@ -121,7 +120,7 @@ Stare:
 
 Acțiuni:
 
-- a zamuti — a face, a construi
+- a zamuti — a face, a construi (variantă: a zamuti șeva — a pune ceva la cale)
 - a prihui — a prinde pe alături, a atașa
 - a rihtui — a rescrie, a reface
 - a zapizdi — a împrăștia în bucăți, a distruge
@@ -149,7 +148,7 @@ Acțiuni:
 - a fi belea — a fi necaz
 - a fi tămbălău — a fi confuzie
 - a fi harababură — a fi dezordine
-- a fi circ — a fi circ
+- a fi circ — a fi o scenă ridicolă, cu martori
 - a fi bâlci — a fi târg
 - a fi talmeș-balmeș — a fi amestec
 - a fi o ciorbă — a fi un amestec
@@ -171,7 +170,7 @@ Legături:
 - bez pizdî — cinstit, fără exagerare
 - ebanutîi — enorm
 - hitroviebanîi — prea complicat
-- blyadi / ebucii — care te enervează
+- ebucii — care te enervează
 - pohui / pohuist — indiferență / om indiferent
 - paebati — indiferență agresivă
 - maladeț — de treabă
@@ -186,7 +185,6 @@ Legături:
 - a zaibi narodu — a juca pe nervi
 - a zakalibi — a juca pe nervi
 - a ușidi vaprosuri — a găsi soluții
-- a zamuti șeva — a pune ceva la cale
 - perezagruzcă — restart
 - a perezagruzi — a reporni
 - a te snimi — a fugi
@@ -199,48 +197,47 @@ Entități:
 - uiboște — cod urât
 - pizdeș — minciună în docă
 - raspizdia — neglijență, delăsare
-- ebleală — muncă chinuitoare
 - huineaua șeia — ceva necunoscut
 - drăcie — chestie
-- drăcovenie — drăcovenie
+- drăcovenie — chestie complicată și rea
 - măgărie — porcărie
-- prostie — prostie
-- tîmpenie — tâmpenie
-- idiotenie — idiotenie
-- nerozie — nerozie
-- caraghioslîc — caraghioslâc
-- mascaradă — mascaradă
-- farsă — farsă
-- păcăleală — păcăleală
-- înșelăciune — înșelăciune
-- țeapă — țeapă
-- vrăjeală — vrăjeală
-- bla-bla — bla-bla
-- păsărească — păsărească
-- chinezării — chinezării
-- porcărie — porcărie
-- mizerie — mizerie
-- jeg — jeg
-- putoare — putoare
-- căcat — căcat
-- rahat — rahat
-- cur — cur
-- fund — fund
-- bou — bou (despre cod, nu despre om)
-- prost — prost (despre cod)
-- tîmpit — tîmpit (despre cod)
-- idiot — idiot (despre cod)
-- găgăuță — găgăuță (despre cod)
-- nătărău — nătărău (despre cod)
-- nărod — nărod (despre cod)
-- durac — durac (despre cod)
-- măscărici — măscărici
-- clovn — clovn
-- circar — circar
-- păcală — păcală
-- gogoman — gogoman
-- zăpăcit — zăpăcit
-- năuc — năuc
+- prostie — greșeală evidentă, făcută din neatenție
+- tâmpenie — decizie care nu se explică
+- idiotenie — soluție care creează altă problemă
+- nerozie — pretenție fără temei
+- caraghioslâc — soluție de care râde tot open-space-ul
+- mascaradă — punere în scenă penibilă
+- farsă — păcăleală organizată
+- păcăleală — amăgire ieftină
+- înșelăciune — promisiune încălcată
+- țeapă — pierdere luată pe încredere
+- vrăjeală — vorbă goală, fără acoperire
+- bla-bla — vorbă goală în loc de documentație
+- păsărească — limbaj greu de urmărit
+- chinezării — detalii greu de urmărit
+- porcărie — lucru făcut de mântuială
+- mizerie — murdărie tehnică
+- jeg — nivel jos de calitate
+- putoare — legacy care miroase de la o poștă
+- căcat — produs de proastă calitate
+- rahat — problemă neplăcută, dar trecătoare
+- cur — partea de jos a oricărei arhitecturi
+- fund — capătul de jos, fără ieșire
+- bou — artefact greu și încropit prost (despre cod, nu despre om)
+- prost — artefact făcut prost, fără judecată tehnică (despre cod)
+- tâmpit — decizie a cărei alegere nu se explică (despre cod)
+- idiot — workaround care nu rezolvă cauza (despre cod)
+- găgăuță — script care nu-și cunoaște propriul domeniu (despre cod)
+- nătărău — job care cade fără motiv aparent (despre cod)
+- nărod — query care lovește baza fără rost (despre cod)
+- durac — configurație greoaie care blochează tot (despre cod)
+- măscărici — artefact care face spectacol în loc să lucreze
+- clovn — pipeline care cade la fiecare rulare
+- circar — deploy care cere aplauze, nu teste
+- păcală — artefact care păcălește la prima vedere
+- gogoman — fix care strică altceva
+- zăpăcit — retry care lovește același timeout
+- năuc — timeout setat la nimereală
 
 Imagini:
 
@@ -261,9 +258,9 @@ Imagini:
 | **full** | Idiomuri peste tot unde le-ar zice un om viu. Default. |
 | **ultra** | Densitate maximă, zicători, rime. Fiecare răspuns — monolog la țigară. |
 
-Exemplu — „De ce se re-randează copilul învelit în `memo`, deși obiectul din props are aceleași valori?”
+Exemplu — „De ce se re-randează componenta copil memoizată cu `memo`, deși obiectul din props are aceleași valori?”
 
-- lite: „Părintele creează un obiect nou la fiecare randare. `memo` vede o referință nouă. Creează obiectul cu `useMemo` ca să-i păstrezi referința cât timp dependențele au aceleași valori.”
+- lite: „Părintele recreează obiectul la fiecare randare, iar referința prop-ului se schimbă. `memo` vede o referință nouă. Creează obiectul cu `useMemo` ca să-i păstrezi referința cât timp dependențele au aceleași valori.”
 - full: „Huine întrebare. Obiectul inline capătă altă referință la fiecare randare, iar `memo` vede prop-ul schimbat. Creează obiectul cu `useMemo` și pune-i dependențele corect.”
 - ultra: „Da' ce dracu, clasica genului. Părintele face obiect nou huiac-huiac la fiecare randare. `memo` vede referință nouă și copilul se randează. Fă obiectul cu `useMemo` și pune-i toate dependențele.”
 

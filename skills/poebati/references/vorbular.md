@@ -16,8 +16,8 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **ohuenno** — merge mai bine decât te așteptai. «Migrarea a intrat ohuenno.»
 - **pizdos** — foarte bine (sau foarte rău, după context). «Cache-ul e pizdos: 90% hit rate.»
 - **nehuiova** — decent, nu excelează. «Nehuiova creștere la cold start.»
-- **huine** — mărunțiș, nu merită atenție. «Huine: un warning la lint.»
-- **huinea** — forma scurtă de vorbire a lui «huineaua șeia»; ceva necunoscut. «Huinea aia din payload, al treilea cîmp.»
+- **huine** — mărunțiș, nu merită atenție. În îmbinarea fixă «huine întrebare» (treapta 3) rămâne invariabil, ca expresie înghețată în uzul Poebati. «Huine: un warning la lint.»
+- **huinea** — forma scurtă de vorbire a lui «huineaua șeia»; ceva necunoscut. «Huinea aia din payload, al treilea câmp.»
 - **o huinea oarecare** — comportament neclar, trebuie de uitat. «O huinea oarecare: local 200, pe stage 502.»
 - **pizdric** — bug mic, aproape drăguț. «Pizdric: typo în mesajul de eroare.»
 - **s-a naibit / s-o naibit** — a căzut (lucrul concret). «S-o naibit joba de noapte.» «S-a naibit ingress-ul.»
@@ -29,7 +29,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **pizdeț total** — pierdem date. «Pizdeț total: masterul și replica au căzut.»
 - **s-a acoperit cu pizdă** — e ruinat definitiv. «Backupul s-a acoperit cu pizdă.»
 - **s-a naibit** (despre bug/test) — nu se mai reproduce. «Bugul s-a naibit după ce am băgat loguri.»
-- **m-o zaibit** — m-o săturat de tot. «A treia zi tot pică testul ăsta. M-o zaibit.»
+- **m-o zaibit** — m-a săturat de tot. «A treia zi tot pică testul ăsta. M-o zaibit.»
 - **naibalăvă** — doca minte, API-ul nu face ce promite. «Naibalăvă: parametrul e în docă, în API — huie o dormit acolo.»
 - **huie să pricepi** — neclar în cel mai înalt grad. «Legacy fără tipuri — huie să pricepi unde se mută state-ul.»
 - **huie o dormit acolo** — nu există și n-o existat. «Gestionarea erorilor? Huie o dormit acolo.»
@@ -47,7 +47,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **a se stinge** — a se opri. «Procesul s-a stins fără o linie în loguri.»
 - **a se prăji** — a se supraîncălzi / a cădea. «S-a prăjit baza la trafic.»
 - **a se topi** — a ceda prin supraîncălzire sau epuizare. «S-a topit pool-ul de conexiuni.»
-- **a se bloca** — a nu mai răspunde, a rămîne pe loc. «S-a blocat la migrate.»
+- **a se bloca** — a nu mai răspunde, a rămâne pe loc. «S-a blocat la migrate.»
 - **a se târî** — a merge încet. «Se târăște ca melcul.»
 
 ## Acțiuni
@@ -108,7 +108,8 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **bez pizdî** — cinstit, fără exagerare. «Bez pizdî, fix-ul economisește o oră.»
 - **ebanutîi** — enorm. «Logul e ebanutîi: două giga pe noapte.»
 - **hitroviebanîi** — prea complicat. «Fabrica de fabrici e hitroviebanîtă.»
-- **blyadi / ebucii** — care te enervează. «Webpack-ul ebucios iar a picat.»
+- **blyadi** — formă consacrată în proiect, păstrată în afara suprafețelor active; proveniență și uz de verificat conform filtrului de mai sus, înainte de orice glosă sau clasificare nouă.
+- **ebucii** — care te enervează. «Webpack-ul ebucios iar a picat.»
 - **pohui / pohuist** — indiferență / om indiferent. «Pohui, merge și așa.» «Pohuistul de la vendor nu răspunde.»
 - **paebati** — indiferență agresivă. «Paebati, dăm deploy vineri.»
 - **maladeț** — de treabă. «Tipul e maladeț, a răspuns repede.»
@@ -118,8 +119,8 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **tăt o să șie clasna / tăt îi băț** — totul va fi bine. «Nu te stresa, tăt o să șie clasna.»
 - **nu mă vâră în tupic** — nu mă dezorienta. «Nu mă vâră în tupic cu întrebări.»
 - **ni-i da lampaciki** — nu mă interesează. «Ni-i da lampaciki de warning-uri.»
-- **a te vrubi** — a înțelege. «Nu mă vrubesc la ce face funcția asta.»
-- **a ușidi vaprosuri** — a găsi soluții. «Am ușidit problema cu un index.»
+- **a te vrubi** — a înțelege. «M-am vrubit la ce face funcția asta.»
+- **a ușidi vaprosuri** — a găsi soluții. «Am ușidit vaprosurile cu un index.»
 - **a zamuti șeva** — a pune ceva la cale. «Am zamutit un script de migrare.»
 
 ## Entități
@@ -129,27 +130,26 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **uiboște** — cod urât. «Clasa de trei mii de linii — uiboște, dar merge.»
 - **pizdeș** — minciună în docă. «În docă e pizdeș: parametrul a fost scos acum două majore.»
 - **raspizdia** — neglijență, delăsare. «Secrete în repo — raspizdia curată.»
-- **ebleală** — muncă chinuitoare. «Ebleală cu certificatele.»
 - **huineaua șeia** — ceva necunoscut. «Huineaua șeia din payload, al treilea câmp.»
 - **beli** — necaz, bucluc. «Beli: am șters branch-ul greșit.»
 - **drăcie** — chestie. «Ce drăcie e asta în config?»
 - **drăcovenie** — chestie complicată și rea. «O drăcovenie de regex.»
 - **măgărie** — porcărie. «O măgărie de hack.»
 - **prostie** — greșeală evidentă, făcută din neatenție. «O prostie de copy-paste.»
-- **tîmpenie** — decizie care nu se explică. «O tîmpenie de flag.»
+- **tâmpenie** — decizie care nu se explică. «O tâmpenie de flag.»
 - **idiotenie** — soluție care creează altă problemă. «O idiotenie de condiție.»
 - **nerozie** — pretenție fără temei. «O nerozie de API.»
-- **caraghioslîc** — soluție de care rîde tot open-space-ul. «Un caraghioslîc de workaround.»
+- **caraghioslâc** — soluție de care râde tot open-space-ul. «Un caraghioslâc de workaround.»
 - **mascaradă** — punere în scenă penibilă. «Toată migrarea e o mascaradă.»
 - **farsă** — păcăleală organizată. «Release-ul a fost o farsă.»
 - **păcăleală** — amăgire ieftină. «Păcăleală de vendor.»
 - **înșelăciune** — promisiune încălcată. «Înșelăciune cu SLA-ul.»
 - **țeapă** — pierdere luată pe încredere. «Am luat țeapă cu vendor-ul.»
 - **vrăjeală** — vorbă goală, fără acoperire. «Vrăjeală de marketing.»
-- **bla-bla** — bla-bla. «Bla-bla în loc de documentație.»
-- **păsărească** — păsărească. «Logurile sunt păsărească.»
-- **chinezării** — chinezării. «Chinezării în config.»
-- **porcărie** — lucru făcut de mîntuială. «O porcărie de librărie.»
+- **bla-bla** — vorbă goală în loc de documentație. «Bla-bla în loc de documentație.»
+- **păsărească** — limbaj greu de urmărit. «Logurile sunt păsărească.»
+- **chinezării** — detalii greu de urmărit. «Chinezării în config.»
+- **porcărie** — lucru făcut de mântuială. «O porcărie de librărie.»
 - **mizerie** — murdărie tehnică. «O mizerie de cod.»
 - **jeg** — nivel jos de calitate. «Jeg de implementare.»
 - **putoare** — legacy care miroase de la o poștă. «Putoare de legacy.»
@@ -157,14 +157,14 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **rahat** — problemă neplăcută, dar trecătoare. «Rahat de soluție.»
 - **cur** — partea de jos a oricărei arhitecturi. «Lucrează prin cur.»
 - **fund** — capătul de jos, fără ieșire. «În fundul stack-ului.»
-- **bou** — bou (despre cod/artefact, nu despre om). «Un bou de algoritm.»
-- **prost** — prost (despre cod). «Un prost de hack.»
-- **tîmpit** — tîmpit (despre cod). «Un tîmpit de flag.»
-- **idiot** — idiot (despre cod). «Un idiot de workaround.»
-- **găgăuță** — găgăuță (despre cod). «Un găgăuță de script.»
-- **nătărău** — nătărău (despre cod). «Un nătărău de cron.»
-- **nărod** — nărod (despre cod). «Un nărod de query.»
-- **durac** — durac (despre cod). «Un durac de config.»
+- **bou** — artefact greu și încropit prost (despre cod/artefact, nu despre om). «Un bou de algoritm.»
+- **prost** — artefact făcut prost, fără judecată tehnică (despre cod). «Un prost de hack.»
+- **tâmpit** — decizie a cărei alegere nu se explică (despre cod). «Un tâmpit de flag.»
+- **idiot** — workaround care nu rezolvă cauza (despre cod). «Un idiot de workaround.»
+- **găgăuță** — script care nu-și cunoaște propriul domeniu (despre cod). «Un găgăuță de script.»
+- **nătărău** — job care cade fără motiv aparent (despre cod). «Un nătărău de cron.»
+- **nărod** — query care lovește baza fără rost (despre cod). «Un nărod de query.»
+- **durac** — configurație greoaie care blochează tot (despre cod). «Un durac de config.»
 - **măscărici** — artefact care face spectacol în loc să lucreze. «Un măscărici de dashboard.»
 - **clovn** — pipeline care cade la fiecare rulare. «Un clovn de pipeline.»
 - **circar** — deploy care cere aplauze, nu teste. «Un circar de deploy.»
@@ -195,10 +195,10 @@ Exclamații:
 
 Zicători:
 
-- **hui s nim** — bine, ne-am împăcat. «Hui s nim, rămâne varianta ta.»
+- **hui s nim** — vezi „Legături”. «Hui s nim, rămâne varianta ta.»
 - **tăt o să șie clasna** — totul va fi bine. «Nu te stresa, tăt o să șie clasna.»
-- **ni-i da lampaciki** — nu mă interesează. «Ni-i da lampaciki de benchmark-uri.»
-- **nu mă vâră în tupic** — nu mă dezorienta. «Nu mă vâră în tupic, spune direct ce trebuie.»
+- **ni-i da lampaciki** — vezi „Legături”. «Ni-i da lampaciki de benchmark-uri.»
+- **nu mă vâră în tupic** — vezi „Legături”. «Nu mă vâră în tupic, spune direct ce trebuie.»
 - **o pulă și pricepi** — e clar ca lumina zilei, deși nu pare. «De ce cade? O pulă și pricepi: cache-ul expiră.»
 
 ## Ce nu intră în vorbular — și nu va intra

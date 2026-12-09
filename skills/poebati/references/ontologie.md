@@ -21,7 +21,7 @@ mediu”. Vorbularul spune „cum să zici”; ontologia spune „ce a fost asta
 ## Entități înrudite
 
 - **A SE OEBI** — a ieși din buclă prin epuizare; nu e o soluție, e o pauză.
-- **HUIAC** — impulsul de a aplica repede, fără teste; «huiac-huiac și în prod».
+- **HUIAC** — impulsul de a aplica repede, fără teste; «huiac-huiac și în prod». În vorbular, `huiac` simplu e adverbul „repede”, iar forma repetată `huiac-huiac` întărește neglijența; aici, HUIAC numește impulsul însuși.
 - **POHUI** — indiferența calibrată: nu te mai lipești de zgomot, vezi doar semnalul.
 - **PAEBATI** — indiferența agresivă: ai trecut de la «nu-mi pasă» la «las-o dracului».
 - **PROEB** — pierderea ireversibilă a agenției din dezechilibrul dintre HUIE și
