@@ -73,7 +73,7 @@ CORE_KEYS = frozenset({
     'pula știe', 'pulavina / pizdulina', 'puteovii', 'putoare', 'păcăleală',
     'păsărească', 'rahat', 'raspizdia', 'rușine ebită', 's-a acoperit cu pizdă',
     's-a dus pe pizdă', 's-a naebnit tot', 's-a naibit / s-o naibit', 's-a pizdit',
-    's-a pornit pizda pe dealuri', 'tot o pula / totuna', 'tâmpenie', 'uiboște',
+    's-a pornit pizda pe dealuri', 'tot o pulă / totuna', 'tâmpenie', 'uiboște',
     'vrăjeală', 'zaebisi', 'înșelăciune', 'țeapă',
 })
 
@@ -93,7 +93,7 @@ SHORT_GLOSS_EQUIVALENCES = {
     'a hupuli': ('a lovi / a aplica fără ceremonie', 'a aplica fără ceremonie'),
     'a merge ca uns': ('a merge perfect', 'perfect'),
     'a merge cu scârțâit': ('a merge, dar cu probleme', 'cu probleme'),
-    'a prihui': ('a prinde pe alături, a atașa', 'a atașa'),
+    'a prihui': ('a prinde ceva de altceva, a atașa', 'a atașa'),
     'a rihtui': ('a rescrie, a reface', 'a rescrie'),
     'a se oebi': ('a se opri, a se calma', 'a se opri'),
     'a te conoibi': ('a te zbate fără rezultat', 'a te zbate'),
@@ -130,7 +130,7 @@ SHORT_GLOSS_EQUIVALENCES = {
     's-a acoperit cu pizdă': ('e ruinat definitiv', 'ruinat'),
     's-a pizdit': ('a căzut brusc și cu zgomot', 'a căzut brusc'),
     's-a pornit pizda pe dealuri': ('a început cascada', 'cascadă'),
-    'tot o pula / totuna': ('oricum, fără diferență', 'oricum'),
+    'tot o pulă / totuna': ('oricum, fără diferență', 'oricum'),
 }
 
 # SKILL minim entries outside the shared core (admitted difference).

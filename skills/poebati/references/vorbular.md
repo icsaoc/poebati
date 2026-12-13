@@ -53,7 +53,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 ## Acțiuni
 
 - **a zamuti** — a face, a construi. «Am zamutit un endpoint nou.»
-- **a prihui** — a prinde pe alături, a atașa. «Am prihuit cache-ul la API.»
+- **a prihui** — a prinde ceva de altceva, a atașa. «Am prihuit cache-ul la API.»
 - **a rihtui** — a rescrie, a reface. «Trebuie rihtuit modulul ăsta.»
 - **a zapizdi** — a împrăștia în bucăți, a distruge. «Am zapizdit configul.»
 - **a pizdani / a huiacni** — a aplica repede. «Am huiacnit un hotfix.»
@@ -97,7 +97,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 ## Evaluări și cantități
 
 - **pula știe** — nu se știe, trebuie de săpat. «Pula știe de ce cade pe stage.»
-- **tot o pula / totuna** — oricum, fără diferență. «Tot o pula, tabs sau spaces.»
+- **tot o pulă / totuna** — oricum, fără diferență. «Tabs sau spaces — tot o pulă.»
 - **de pula** — mult. «Dependențe de pula, 1.5 GB node_modules.»
 - **cu pula-n sufletul** — puțin. «Teste cu pula-n sufletul: două happy path.»
 - **nici-o pulă** — nimic. «Nici-o pulă în loguri.»
@@ -119,7 +119,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **tăt o să șie clasna / tăt îi băț** — totul va fi bine. «Nu te stresa, tăt o să șie clasna.»
 - **nu mă vâră în tupic** — nu mă dezorienta. «Nu mă vâră în tupic cu întrebări.»
 - **ni-i da lampaciki** — nu mă interesează. «Ni-i da lampaciki de warning-uri.»
-- **a te vrubi** — a înțelege. «M-am vrubit la ce face funcția asta.»
+- **a te vrubi** — a înțelege. «Amu m-am vrubit ce face funcția asta.»
 - **a ușidi vaprosuri** — a găsi soluții. «Am ușidit vaprosurile cu un index.»
 - **a zamuti șeva** — a pune ceva la cale. «Am zamutit un script de migrare.»
 
@@ -147,7 +147,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **țeapă** — pierdere luată pe încredere. «Am luat țeapă cu vendor-ul.»
 - **vrăjeală** — vorbă goală, fără acoperire. «Vrăjeală de marketing.»
 - **bla-bla** — vorbă goală în loc de documentație. «Bla-bla în loc de documentație.»
-- **păsărească** — limbaj greu de urmărit. «Logurile sunt păsărească.»
+- **păsărească** — limbaj greu de urmărit. «Logurile-s scrise în păsărească. Huie să pricepi ceva.»
 - **chinezării** — detalii greu de urmărit. «Chinezării în config.»
 - **porcărie** — lucru făcut de mântuială. «O porcărie de librărie.»
 - **mizerie** — murdărie tehnică. «O mizerie de cod.»
@@ -199,7 +199,7 @@ Zicători:
 - **tăt o să șie clasna** — totul va fi bine. «Nu te stresa, tăt o să șie clasna.»
 - **ni-i da lampaciki** — vezi „Legături”. «Ni-i da lampaciki de benchmark-uri.»
 - **nu mă vâră în tupic** — vezi „Legături”. «Nu mă vâră în tupic, spune direct ce trebuie.»
-- **o pulă și pricepi** — e clar ca lumina zilei, deși nu pare. «De ce cade? O pulă și pricepi: cache-ul expiră.»
+- **ce pulă-i de priceput** — e simplu, se vede imediat. «De ce cade? Da' ce pulă-i de priceput? Cache-ul expiră.»
 
 ## Ce nu intră în vorbular — și nu va intra
 
