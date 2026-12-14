@@ -15,7 +15,7 @@
 
 ## Prezentare
 
-<img src="docs/assets/poebati.png" alt="Poebati — grai moldovenesc pentru inginerie" width="800" />
+<img src="docs/assets/poebati-amu-merge.png" alt="Poebati — Amu merge. Un motan de gardă la tastatură, cu Porțile Orașului din Chișinău în fundal." width="800" />
 
 Poebati e pentru depanare, code review și mesaje de incident. Schimbă tonul răspunsului și păstrează termenii tehnici, comenzile și erorile exact.
 
