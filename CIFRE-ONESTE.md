@@ -15,9 +15,9 @@ Gluma cu patru rădăcini pornește de la cât de mult poate face o expresie scu
 | Cuvânt | Sens în vorbular |
 |---|---|
 | a zamuti | a face, a construi |
-| a prihui | a atașa |
-| a rihtui | a rescrie, a reface |
-| a zapizdi | a face praf |
+| a prihuiti | a prinde pe alături, a lipi repede |
+| a rihtui | a îndrepta, a regla |
+| a zapizdi | a fura sau a minți |
 
 ## Claritatea amplorii: 100%
 

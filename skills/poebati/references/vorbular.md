@@ -14,36 +14,37 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 
 - **zaebisi** — minunat, foarte bine. «Clusterul merge zaebisi.»
 - **ohuenno** — merge mai bine decât te așteptai. «Migrarea a intrat ohuenno.»
-- **pizdos** — foarte bine (sau foarte rău, după context). «Cache-ul e pizdos: 90% hit rate.»
-- **nehuiova** — decent, nu excelează. «Nehuiova creștere la cold start.»
-- **huine** — mărunțiș, nu merită atenție. În îmbinarea fixă «huine întrebare» (treapta 3) rămâne invariabil, ca expresie înghețată în uzul Poebati. «Huine: un warning la lint.»
+- **pizdos** — super, tare, exclusiv pozitiv. «Pizdos! Am scos un query și pagina se încarcă de trei ori mai repede.»
+- **nehuiova** — surprinzător de bine. «Pornea în zece secunde, amu pornește în șase. Nehuiova!»
+- **huine** — mărunțiș, nu merită atenție. «Îi o huine. Un singur warning la lint.»
 - **huinea** — forma scurtă de vorbire a lui «huineaua șeia»; ceva necunoscut. «Huinea aia din payload, al treilea câmp.»
-- **o huinea oarecare** — comportament neclar, trebuie de uitat. «O huinea oarecare: local 200, pe stage 502.»
+- **o huinea oareși** — comportament neclar, trebuie de uitat. Și «huineaua șeia» când arăți despre ce-i vorba. «O huinea oareși. Local merge, pe stage pică.»
 - **pizdric** — bug mic, aproape drăguț. «Pizdric: typo în mesajul de eroare.»
-- **s-a naibit / s-o naibit** — a căzut (lucrul concret). «S-o naibit joba de noapte.» «S-a naibit ingress-ul.»
-- **s-a naebnit tot** — a căzut tot, general. «S-a naebnit tot: master, replică, backup.»
-- **s-a pizdit** — a căzut brusc și cu zgomot. «S-a pizdit ingress-ul la 3 noaptea.»
-- **s-a dus pe pizdă** — s-a degradat serios. «Latența s-a dus pe pizdă.»
-- **s-a pornit pizda pe dealuri** — a început cascada. «A căzut redis-ul — și s-a pornit pizda pe dealuri.»
-- **pizdeț** — uimitor sau treabă foarte rea, după context; în scară — critic. «Pizdeț: discul se termină în două ore.» «Pizdeț ce bine a intrat migrarea.»
+- **s-a iebit / s-a naibit / s-o naibit** — a cedat dintr-odată. «S-o naibit joba de noapte. Până ieri mergea.»
+- **s-a naebnit** — s-a stricat un serviciu sau un lucru anume. «S-a naebnit Redis. Baza încă merge.»
+- **s-a naebnit tot** — a căzut tot sistemul. «S-a naebnit tot. Nici în panoul de administrare nu mai intru.»
+- **s-a pizdit** — s-a prăbușit brusc, cu zgomot. «Iebliși! S-a pizdit ingress-ul și s-au pornit tăte alertele.»
+- **s-a dus pe pizdă** — s-a degradat serios. «S-a dus pe pizdă tot deploy-ul.»
+- **și de-amu ține-te** — a început cascada. «O picat Redis și de-amu ține-te! Întâi sesiunile, pe urmă coada, pe urmă baza.»
+- **pizdeț** — situație critică sau intensificator în expresii. «Pizdeț, în două ore rămânem fără spațiu.» «Pizdeț ce bine merge!»
 - **pizdeț total** — pierdem date. «Pizdeț total: masterul și replica au căzut.»
-- **s-a acoperit cu pizdă** — e ruinat definitiv. «Backupul s-a acoperit cu pizdă.»
-- **s-a naibit** (despre bug/test) — nu se mai reproduce. «Bugul s-a naibit după ce am băgat loguri.»
-- **m-o zaibit** — m-a săturat de tot. «A treia zi tot pică testul ăsta. M-o zaibit.»
-- **naibalăvă** — doca minte, API-ul nu face ce promite. «Naibalăvă: parametrul e în docă, în API — huie o dormit acolo.»
-- **huie să pricepi** — neclar în cel mai înalt grad. «Legacy fără tipuri — huie să pricepi unde se mută state-ul.»
-- **huie o dormit acolo** — nu există și n-o existat. «Gestionarea erorilor? Huie o dormit acolo.»
-- **nici musca n-o ebit** — proaspăt, neatins. «Instanță nouă, nici musca n-o ebit.»
-- **prin cur** — merge, dar îți e rușine. «Merge prin cur, dar merge.»
-- **rușine ebită** — legacy. «Modul din 2014, rușine ebită.»
-- **ebleală** — muncă chinuitoare, fără rezultat. «Ebleală cu certificatele — jumătate de zi.»
-- **a te zaibi** — a te sătura. «M-am zaibit de flaky tests.»
+- **s-o dus dracului** — e ruinat definitiv. «S-o dus dracului și ultima copie. N-avem de unde restaura.»
+- **o intrat în pământ** — bugul nu se mai reproduce. «Cum am pus logurile, bugul parcă o intrat în pământ. Scot logurile și mai încerc.»
+- **m-o zaibit** — ceva sau cineva m-a enervat, m-a săturat. «M-o zaibit testul ista. Azi verde, mâine roșu.»
+- **naibalăvă** — doca minte, API-ul nu face ce promite. «Naibalăvă: parametrul e în docă, în API — nici pomeneală.»
+- **înțelegi o pulă** — nu mai poți desluși nimic. «Trei funcții scriu în același obiect. Mai înțelegi o pulă din codul ăsta.»
+- **nici pomeneală** — lipsește cu desăvârșire. «Gestionarea erorilor? Nici pomeneală.»
+- **nici dracu nu s-o atins de ea** — proaspăt, neatins. «Instanța-i nouă. Nici dracu nu s-o atins de ea.»
+- **prin cur** — merge, da' îi rușine. «Merge prin cur, da' merge.»
+- **de toată rușinea** — făcut de mântuială, de ți-i rușine să-l arăți. «Cod de toată rușinea. Parola-i în clar, în comentariu.»
+- **futai / iebleală** — muncă lungă și chinuitoare, chiar dacă o duci la capăt. «Atâta futai pentru două rânduri de CSS?» «După o zi de iebleală cu certificatele, amu merge.»
+- **a te zaibi** — a te sătura de atâta chin, a te epuiza. «M-am zaibit să caut prin trei mii de rânduri de loguri.»
 - **a zaibi narodu** — a juca pe nervi. «Cron-ul zaibește narodu.»
 - **a zakalibi** — a juca pe nervi. «M-a zakalibit coada asta de retry-uri.»
 - **perezagruzcă** — restart. «Dă o perezagruzcă la serviciu.»
 - **a perezagruzi** — a reporni. «Am perezagruzit nginx-ul.»
-- **a te snimi** — a fugi. «Procesul s-a snimit fără o linie în loguri.»
-- **a te sîbi** — a da bir cu fugiții. «Workerul s-a sîbit fără să lase loguri.»
+- **a te snimi / a o șterge** — a dispărea fără urmă. «Procesul s-a snimit fără să lase un rând în loguri.»
+- **a te sibi / a o sibi din gară** — a da bir cu fugiții. «Doi workeri lucrează. Al treilea o sibit-o din gară.»
 - **a se stinge** — a se opri. «Procesul s-a stins fără o linie în loguri.»
 - **a se prăji** — a se supraîncălzi / a cădea. «S-a prăjit baza la trafic.»
 - **a se topi** — a ceda prin supraîncălzire sau epuizare. «S-a topit pool-ul de conexiuni.»
@@ -53,22 +54,27 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 ## Acțiuni
 
 - **a zamuti** — a face, a construi. «Am zamutit un endpoint nou.»
-- **a prihui** — a prinde ceva de altceva, a atașa. «Am prihuit cache-ul la API.»
-- **a rihtui** — a rescrie, a reface. «Trebuie rihtuit modulul ăsta.»
-- **a zapizdi** — a împrăștia în bucăți, a distruge. «Am zapizdit configul.»
+- **a prihuiti** — a prinde pe alături, a lipi repede. «Am prihuit un cache la API.»
+- **a rihtui** — a îndrepta, a regla. «Mai rihtuim două praguri și gata.»
+- **a perhui** — a rescrie, a reface tot de la zero. «Pentru un buton perhuiești tot modulul?»
+- **a zapizdi** — a fura sau a minți. «În raport scrie că avem backup. Cineva o zapizdit. Discul îi gol.»
+- **a rashui** — a sparge, a împrăștia în bucăți. «Cu un singur flag rashuiești tot layout-ul.»
 - **a pizdani / a huiacni** — a aplica repede. «Am huiacnit un hotfix.»
 - **a hupuli** — a lovi / a aplica fără ceremonie. «Bagă backup-ul, apoi hupulește.»
-- **a te praibi** — a greși (în evaluare, în calcul). «M-am praibit la estimare.»
-- **m-am proebit / proeb** — am scăpat, am ratat. «Proeb-ul e al meu.»
-- **a măsura cu pula la nas** — a evalua din ochi. «Am măsurat cu pula la nas: două zile.»
-- **la pulă l-am văzut** — a ignora conștient. «Warning-ul l-am văzut la pulă.»
+- **a te praiebi** — a greși în calcul sau în estimare. «M-am praiebit la estimare. Am zis două ore, o ieșit două zile.»
+- **a te proiebi / proeb** — a rata, a pierde sau a scăpa ceva din vedere. «M-am proiebit cu deadline-ul. Trebuia ieri. Proeb-ul îi al meu.»
+- **din ochi** — estimare aproximativă. «Așa, din ochi, aș zice vreo două zile.»
+- **a-ți băga pula în** — a ignora conștient. «Mi-am băgat pula în warning-ul ăsta. E din codul generat.»
 - **a te câca îmbrăcat** — a te munci fără rezultat. «M-am câcat îmbrăcat cu ESLint-ul.»
-- **nu-mi fute mosorica** — nu complica. «Nu-mi fute mosorica, dă-mi fix-ul.»
-- **a da cu huie în vânt** — a pierde timpul. «Workerii dau cu huie în vânt.»
-- **a te conoibi** — a te zbate fără rezultat. «M-am conoibit cu webpack-ul.»
-- **a te năibi** — a te chinui / a intra în buclă. «M-am năibit cu aliasurile.»
+- **nu-mi fute mosorica** — nu-mi iebi creierii, nu complica. «Nu-mi fute mosorica, dă-mi fix-ul.»
+- **a bate pula prin sat / a bate huie / a freca huie** — a sta degeaba, a lenevi. În lite, „stau degeaba”. În full, „freacă huie”. În ultra, „bat pula prin sat”. «Workerii freacă huie. Coada-i goală.» «De dimineață bat pula prin sat.»
+- **acolo încă nici pula nu-i făcut** — lucrul nici n-a început. «Migrarea? Acolo încă nici dracu nu s-o apucat de lucru.»
+- **a te conoibi** — a te chinui fără rezultat. «M-am conoibit cu webpack-ul și tăt degeaba.»
+- **a te învârti ca curu-n căldare / a te fofoi** — a umbla de colo-colo fără rost. «Mă învârt ca curu-n căldare între trei repo-uri.»
+- **a te naibi / a te naiebi** — a te chinui până la epuizare. «M-am naibit cu certificatele până le-am dat de capăt.»
+- **a te învârti în cerc** — a repeta aceeași încercare fără să avansezi. «Ne învârtim în cerc. A treia oară schimbăm același flag.»
 - **a se oebi** — a se opri, a se calma. «O să se oebească după ce fixezi seed-ul.»
-- **a se pizdi** — a intra în buclă / a cădea. «Serviciul s-a pizdit și s-a culcat singur.»
+- **a se pizdi** — a se prăbuși brusc, cu zgomot. «S-a pizdit serviciul și s-au aprins tăte alertele.»
 - **a merge ca uns** — a merge perfect. «Rebase-ul a mers ca uns.»
 - **a merge strună** — a merge fără probleme. «După fix, merge strună.»
 - **a merge cu scârțâit** — a merge, dar cu probleme. «Merge cu scârțâit, dar merge.»
@@ -89,7 +95,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **a fi o pacoste** — a fi o povară care nu se termină. «Cron-ul e o pacoste.»
 - **a fi o nenorocire** — a fi un dezastru. «Migrarea e o nenorocire.»
 - **a fi un dezastru** — a fi rupt, dar încă viu. «E un dezastru, dar merge.»
-- **a fi un circ cu cai** — a fi circ complet. «E circ cu cai la review.»
+- **circ cu cai** — haos total din improvizații și complicații inutile. «Trei cronuri și un script care verifică dacă celelalte lucrează. Circ cu cai. Da' noi avem coadă de doi ani.»
 - **a fi un târg de vechituri** — a fi un talmeș-balmeș. «Repo-ul e un târg de vechituri.»
 - **a fi un hău** — a fi o prăpastie. «Fără teste, e un hău.»
 - **a fi un pustiu** — a fi gol. «În module e pustiu.»
@@ -98,18 +104,19 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 
 - **pula știe** — nu se știe, trebuie de săpat. «Pula știe de ce cade pe stage.»
 - **tot o pulă / totuna** — oricum, fără diferență. «Tabs sau spaces — tot o pulă.»
-- **de pula** — mult. «Dependențe de pula, 1.5 GB node_modules.»
-- **cu pula-n sufletul** — puțin. «Teste cu pula-n sufletul: două happy path.»
-- **nici-o pulă** — nimic. «Nici-o pulă în loguri.»
-- **de pe pula** — de ce dintr-o dată. «De pe pula a picat marțea?»
-- **nah / nahuia** — pentru ce. «Nahuia left-pad aici?»
+- **dohuia** — foarte mult. «Dohuia de dependențe. Numai node_modules are un giga jumate.»
+- **cât să nu zici că n-avem** — foarte puțin. «Teste avem cât să nu zici că n-avem. Două, și amândouă pe cazul fericit.»
+- **nici o pulă / nici pula** — nimic. «Nici o pulă în loguri.» «Teste? Nici pula.»
+- **de ce pula mea** — întrebare indignată la o surpriză. «De ce pula mea pică tocmai marțea?»
+- **nah / nahuia** — pentru ce, cu ce scop. „Nah” e forma scurtă, „nahuia” cea completă. «Nah încă un proxy?» «Nahuia ne trebuie două cache-uri?»
 - **iaca pula** — nu, n-o ieșit. «Iaca pula: rollback-ul iar a căzut.»
-- **hui s nim** — bine, ne-am împăcat. «Hui s nim, rămâne cum am stabilit.»
+- **hui s nim** — lasă-l în pula lui, renunț, nu-mi mai bat capul. «Hui s nim, lasă butonul albastru. Hai să reparăm plata.»
 - **bez pizdî** — cinstit, fără exagerare. «Bez pizdî, fix-ul economisește o oră.»
-- **ebanutîi** — enorm. «Logul e ebanutîi: două giga pe noapte.»
-- **hitroviebanîi** — prea complicat. «Fabrica de fabrici e hitroviebanîtă.»
+- **cât casa** — enorm. «Un log cât casa. Doi giga pe noapte.»
+- **ebanutîi** — absurd de complicat. «Ce regex ebanutîi! Patru sute de semne ca să verifici o dată.»
+- **hitroviebanîi / hitroviebană / hitroviebano** — prea complicat. Ultima formă se folosește adverbial. «Un config hitroviebanîi.» «Hitroviebană treabă.» «Tare hitroviebano au mai făcut-o.»
 - **blyadi** — formă consacrată în proiect, păstrată în afara suprafețelor active; proveniență și uz de verificat conform filtrului de mai sus, înainte de orice glosă sau clasificare nouă.
-- **ebucii** — care te enervează. «Webpack-ul ebucios iar a picat.»
+- **iebucios / iebucoasă / iebucioși / iebucoase** — care te enervează. «Un timeout iebucios, o eroare iebucoasă.» «Workeri iebucioși și alerte iebucoase.»
 - **pohui / pohuist** — indiferență / om indiferent. «Pohui, merge și așa.» «Pohuistul de la vendor nu răspunde.»
 - **paebati** — indiferență agresivă. «Paebati, dăm deploy vineri.»
 - **maladeț** — de treabă. «Tipul e maladeț, a răspuns repede.»
@@ -125,12 +132,15 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 
 ## Entități
 
-- **pulavina / pizdulina** — chestie neidentificată. «Ce pulavină e aia în payload?»
+- **huiovină / pulavină** — chestie neidentificată. «Da' huiovina asta de ce se încarcă de patru ori?» «Ce pulavină-i asta în payload?»
+- **huiniușcă** — chestie mică, aparent neînsemnată. «Vezi huiniușca șeia din colț? O scoți și se duce pe pizdă tot formularul.»
+- **pizdiulină / pizdulină** — obiect mic neidentificat. «Ce pizdiulină mai îi și asta lângă buton?»
+- **pizdiucică** — chestie mică, numită cu ironie sau afecțiune. «Iaca pizdiucica vinovată. Un spațiu la sfârșitul tokenului.»
 - **poebeni / huetă** — gunoi, bătaie de cap. «Librăria asta e poebeni: doi maintaineri, amândoi au plecat.»
-- **uiboște** — cod urât. «Clasa de trei mii de linii — uiboște, dar merge.»
+- **uiobișe / uiboște** — cod sau lucru urât. «Clasa asta de trei mii de rânduri îi un uiboște, da' merge.»
 - **pizdeș** — minciună în docă. «În docă e pizdeș: parametrul a fost scos acum două majore.»
-- **raspizdia** — neglijență, delăsare. «Secrete în repo — raspizdia curată.»
-- **huineaua șeia** — ceva necunoscut. «Huineaua șeia din payload, al treilea câmp.»
+- **raspizdeaistvo** — neglijență, delăsare, dezordine. «Secrete în repo, backup pe același disc. Raspizdeaistvo curat.»
+- **huineaua șeia** — chestia aia, cu nume sau rost neclar. «Huineaua șeia din payload, al treilea câmp.»
 - **beli** — necaz, bucluc. «Beli: am șters branch-ul greșit.»
 - **drăcie** — chestie. «Ce drăcie e asta în config?»
 - **drăcovenie** — chestie complicată și rea. «O drăcovenie de regex.»
@@ -147,7 +157,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **țeapă** — pierdere luată pe încredere. «Am luat țeapă cu vendor-ul.»
 - **vrăjeală** — vorbă goală, fără acoperire. «Vrăjeală de marketing.»
 - **bla-bla** — vorbă goală în loc de documentație. «Bla-bla în loc de documentație.»
-- **păsărească** — limbaj greu de urmărit. «Logurile-s scrise în păsărească. Huie să pricepi ceva.»
+- **păsărească** — limbaj greu de urmărit. «Logurile-s scrise în păsărească. Înțelegi o pulă din ele.»
 - **chinezării** — detalii greu de urmărit. «Chinezării în config.»
 - **porcărie** — lucru făcut de mântuială. «O porcărie de librărie.»
 - **mizerie** — murdărie tehnică. «O mizerie de cod.»
@@ -181,12 +191,12 @@ Exclamații:
 
 - **de te caci pe tine** — uimitor, în ambele sensuri. «De te caci pe tine: prima rundă verde.»
 - **ahuiencik** — uau, mică minune. «Ahuiencik: indexul a intrat din prima.»
-- **ebs** — sunetul căderii. «Noaptea — ebs — și s-a naibit staging-ul.»
-- **ebliși** — sunetul căderii, mai moldovenesc. «Ebliși: a picat exact la demo.»
+- **iebs** — onomatopee pentru o cădere bruscă. «Noaptea, iebs, s-o naebnit Redis.»
+- **iebliși** — onomatopee pentru o cădere cu zgomot. «Iebliși! O picat exact la demo.»
 - **blea** — interjecție vulgară. «Blea, am șters branch-ul greșit.»
-- **ca dracu** — neted, fără probleme. «Rollback-ul a intrat ca dracu: treizeci de secunde.»
+- **brici** — fără nicio poticneală. «O mers brici. În treizeci de secunde eram înapoi pe versiunea veche.»
 - **la dracu** — de șters, de aruncat. «Microserviciile astea — la dracu, aici e monolit de cinci sute de linii.»
-- **huiac** — repede. «Huiac — și în prod.»
+- **huiac** — onomatopee și adverb, poc, dintr-odată, repede. «Huiac, s-o stins ecranul.» «Am pus patch-ul huiac și am rulat testele.»
 - **huiac-huiac** — repede și fără teste. «Huiac-huiac și în prod, testele ajung din urmă.»
 - **sictir** — la o parte; adresat situației, nu omului. «Sictir, warning-ul ăsta de trei zile.»
 - **bă** — adresare directă, fără politețe. «Bă, vezi că `DATABASE_URL` e gol.»
@@ -195,7 +205,7 @@ Exclamații:
 
 Zicători:
 
-- **hui s nim** — vezi „Legături”. «Hui s nim, rămâne varianta ta.»
+- **hui s nim** — vezi „Legături”. «Hui s nim, nu-mi mai bat capul cu tema. Rămâne cum îi.»
 - **tăt o să șie clasna** — totul va fi bine. «Nu te stresa, tăt o să șie clasna.»
 - **ni-i da lampaciki** — vezi „Legături”. «Ni-i da lampaciki de benchmark-uri.»
 - **nu mă vâră în tupic** — vezi „Legături”. «Nu mă vâră în tupic, spune direct ce trebuie.»
@@ -204,6 +214,5 @@ Zicători:
 ## Ce nu intră în vorbular — și nu va intra
 
 Insulte adresate oamenilor, epitete etnice și înjurături îndreptate spre familie.
-Idiomurile împietrite («ca dracu» = neted, «la dracu» = de șters) rămân — sunt
-frazeologisme, nu sunt îndreptate spre nimeni. Matul țintește bug-ul, codul,
-configurația și lumea. Oamenii — ai noștri, suntem în același tranșeu.
+Matul țintește bug-ul, codul, configurația și lumea.
+Oamenii — ai noștri, suntem în același tranșeu.

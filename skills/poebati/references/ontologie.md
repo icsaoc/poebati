@@ -6,6 +6,10 @@ mediu”. Vorbularul spune „cum să zici”; ontologia spune „ce a fost asta
 
 ## Nucleu
 
+În formule, termenii scriși cu majuscule au sensuri satirice. În conversație
+folosește [vorbularul](vorbular.md). O zi de iebleală se poate termina cu un
+fix bun. EBEALĂ începe când mai dai un rebuild doar ca să vezi bara mișcându-se.
+
 - **PIZDA** — bucla recursivă de feedback, unde PIZDA(n) = PIZDA(n−1) ⊕ EBEALĂ
   (vezi autopoieza lui Luhmann). Ea e și începutul sfârșitului. Inginerește:
   sistemul repară ce a stricat fix-ul anterior, și fiecare iterație o naște pe
@@ -13,19 +17,19 @@ mediu”. Vorbularul spune „cum să zici”; ontologia spune „ce a fost asta
 - **EBEALĂ** — activitate ciclică fără ieșire existențială, simulacru de
   productivitate; operandul care prelungește recursia PIZDEI. Inginerește: muncă
   de dragul muncii — rebuild fără ipoteză nouă, refactorizare de dragul refactorizării.
-- **A SE PIZDI** — a intra în PIZDĂ. Verb de lucru: «Retry-urile fără backoff —
-  serviciul s-a pizdit și s-a culcat singur.»
-- **A SE NĂIBI** — a intra în buclă prin oboseală: nu mai schimbi strategia, doar
-  repeți același fix cu o față mai obosită.
+- **A SE PIZDI** — momentul în care bucla se anunță sonor. «Iebliși!
+  S-a pizdit serviciul.» În vorbire descrie prăbușirea bruscă.
+- **A TE NAIBI** — a te chinui până la epuizare. Dacă repeți aceeași
+  încercare fără o ipoteză nouă, te învârți în cerc.
 
 ## Entități înrudite
 
 - **A SE OEBI** — a ieși din buclă prin epuizare; nu e o soluție, e o pauză.
-- **HUIAC** — impulsul de a aplica repede, fără teste; «huiac-huiac și în prod». În vorbular, `huiac` simplu e adverbul „repede”, iar forma repetată `huiac-huiac` întărește neglijența; aici, HUIAC numește impulsul însuși.
+- **HUIAC** — impulsul de a aplica pe loc. În vorbire poate fi și sunetul unei mișcări bruște. «Huiac-huiac și în prod» adaugă graba cu care ai sărit peste teste.
 - **POHUI** — indiferența calibrată: nu te mai lipești de zgomot, vezi doar semnalul.
 - **PAEBATI** — indiferența agresivă: ai trecut de la «nu-mi pasă» la «las-o dracului».
 - **PROEB** — pierderea ireversibilă a agenției din dezechilibrul dintre HUIE și
-  OHUENNO. «Am proebit deadline-ul» — caz clasic.
+  OHUENNO. «M-am proiebit cu deadline-ul» — caz clasic.
 - **NAIBALĂ** — introducerea unui algoritm fals în structura interacțiunilor;
   minciună sau distorsiune. Vezi «naibalăvă» în vorbular.
 - **EBLAN** — rolul abstract din buclă care optimizează metrica în detrimentul rezultatului.
@@ -44,8 +48,8 @@ mediu”. Vorbularul spune „cum să zici”; ontologia spune „ce a fost asta
 ## Limita PIZDEI
 
 Limita există și se măsoară: al treilea fix pe același loc — deja treapta 7 pe scară.
-Te-ai pizdit — spune-o cu voce tare și schimbă strategia: ipoteză nouă, un pas
+Te învârți în cerc — spune-o cu voce tare și schimbă strategia: ipoteză nouă, un pas
 înapoi, întrebare cinstită către utilizator. A patra iterație nu o huiacni.
 
 Dozaj: ontologia e ramă de înțelegere, nu lexic pe fiecare răspuns. Termenii
-nucleului apar când sistemul chiar s-a pizdit — și e timpul să numești ce se întâmplă.
+nucleului apar când repari iar ce-ai stricat la fix-ul precedent — și e timpul să numești ce se întâmplă.

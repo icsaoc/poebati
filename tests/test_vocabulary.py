@@ -35,8 +35,8 @@ SCAN_FILES = [
 ]
 
 # D1 editorial registry: spellings kept as project usage (see vorbular
-# entries for a te sîbi, bez pizdî, ebanutîi, hitroviebanîi).
-ALLOWED_GRAI = ('sîbi', 'sîbit', 'hitroviebanîi', 'hitroviebanîtă', 'pizdî', 'ebanutîi')
+# entries for bez pizdî, ebanutîi, hitroviebanîi).
+ALLOWED_GRAI = ('hitroviebanîi', 'pizdî', 'ebanutîi')
 
 # Old-spelling families (whole word, case-insensitive, with flexions).
 OLD_ORTHOGRAPHY_PATTERNS = [
@@ -53,28 +53,33 @@ OLD_ORTHOGRAPHY_PATTERNS = [
 ]
 
 CORE_KEYS = frozenset({
-    'a da cu huie în vânt', 'a fi belea', 'a fi bâlci', 'a fi circ', 'a fi harababură',
-    'a fi jale', 'a fi o ciorbă', 'a fi o mămăligă', 'a fi prăpăd', 'a fi tămbălău',
-    'a fi varză', 'a hupuli', 'a merge ca uns', 'a merge cu scârțâit',
-    'a măsura cu pula la nas', 'a pizdani / a huiacni', 'a prihui', 'a rihtui',
-    'a se oebi', 'a te conoibi', 'a te câca îmbrăcat', 'a te praibi', 'a te snimi',
-    'a te vrubi', 'a te zaibi', 'a ușidi vaprosuri', 'a zaibi narodu', 'a zamuti',
-    'a zapizdi', 'ahuiencik', 'bez pizdî', 'bla-bla', 'ebucii', 'ca dracu',
-    'caraghioslâc', 'chinezării', 'ciotka', 'cu pula-n sufletul', 'cur', 'căcat',
-    'de pe pula', 'de pula', 'de te caci pe tine', 'drăcie', 'drăcovenie', 'ebanutîi',
-    'ebleală', 'farsă', 'fund', 'hitroviebanîi', 'hui s nim', 'huiac', 'huiac-huiac',
-    'huie o dormit acolo', 'huie să pricepi', 'huine', 'huinea', 'huineaua șeia',
-    'iaca pula', 'idiotenie', 'jeg', 'klasna', 'la dracu', 'la pulă l-am văzut',
-    'm-o zaibit', 'maladeț', 'mascaradă', 'mizerie', 'măgărie', 'nah / nahuia',
-    'naibalăvă', 'nehuiova', 'nerozie', 'ni-i da lampaciki', 'nici musca n-o ebit',
-    'nici-o pulă', 'nu mă vâră în tupic', 'nu-mi fute mosorica', 'o huinea oarecare',
-    'ohuenno', 'paebati', 'perezagruzcă', 'pizdeș', 'pizdeț', 'pizdeț total', 'pizdos',
-    'pizdric', 'poebeni / huetă', 'pohui / pohuist', 'porcărie', 'prin cur', 'prostie',
-    'pula știe', 'pulavina / pizdulina', 'puteovii', 'putoare', 'păcăleală',
-    'păsărească', 'rahat', 'raspizdia', 'rușine ebită', 's-a acoperit cu pizdă',
-    's-a dus pe pizdă', 's-a naebnit tot', 's-a naibit / s-o naibit', 's-a pizdit',
-    's-a pornit pizda pe dealuri', 'tot o pulă / totuna', 'tâmpenie', 'uiboște',
-    'vrăjeală', 'zaebisi', 'înșelăciune', 'țeapă',
+    'a bate pula prin sat / a bate huie / a freca huie', 'a fi belea', 'a fi bâlci', 'a fi circ',
+    'a fi harababură', 'a fi jale', 'a fi o ciorbă', 'a fi o mămăligă', 'a fi prăpăd',
+    'a fi tămbălău', 'a fi varză', 'a hupuli', 'a merge ca uns', 'a merge cu scârțâit',
+    'a perhui', 'a pizdani / a huiacni', 'a prihuiti', 'a rashui', 'a rihtui', 'a se oebi',
+    'a se pizdi', 'a te conoibi', 'a te câca îmbrăcat', 'a te naibi / a te naiebi',
+    'a te praiebi', 'a te proiebi / proeb', 'a te sibi / a o sibi din gară',
+    'a te snimi / a o șterge', 'a te vrubi', 'a te zaibi',
+    'a te învârti ca curu-n căldare / a te fofoi', 'a te învârti în cerc', 'a ușidi vaprosuri',
+    'a zaibi narodu', 'a zamuti', 'a zapizdi', 'a-ți băga pula în',
+    'acolo încă nici pula nu-i făcut', 'ahuiencik', 'bez pizdî', 'bla-bla', 'brici',
+    'caraghioslâc', 'chinezării', 'ciotka', 'circ cu cai', 'cur', 'cât casa',
+    'cât să nu zici că n-avem', 'căcat', 'de ce pula mea', 'de te caci pe tine',
+    'de toată rușinea', 'din ochi', 'dohuia', 'drăcie', 'drăcovenie', 'ebanutîi', 'farsă', 'fund',
+    'futai / iebleală', 'hitroviebanîi / hitroviebană / hitroviebano', 'hui s nim', 'huiac',
+    'huiac-huiac', 'huine', 'huinea', 'huineaua șeia', 'huiniușcă', 'huiovină / pulavină',
+    'iaca pula', 'idiotenie', 'iebliși', 'iebs', 'iebucios / iebucoasă / iebucioși / iebucoase',
+    'jeg', 'klasna', 'la dracu', 'm-o zaibit', 'maladeț', 'mascaradă', 'mizerie', 'măgărie',
+    'nah / nahuia', 'naibalăvă', 'nehuiova', 'nerozie', 'ni-i da lampaciki',
+    'nici dracu nu s-o atins de ea', 'nici o pulă / nici pula', 'nici pomeneală',
+    'nu mă vâră în tupic', 'nu-mi fute mosorica', 'o huinea oareși', 'o intrat în pământ',
+    'ohuenno', 'paebati', 'perezagruzcă', 'pizdeș', 'pizdeț', 'pizdeț total', 'pizdiucică',
+    'pizdiulină / pizdulină', 'pizdos', 'pizdric', 'poebeni / huetă', 'pohui / pohuist',
+    'porcărie', 'prin cur', 'prostie', 'pula știe', 'puteovii', 'putoare', 'păcăleală',
+    'păsărească', 'rahat', 'raspizdeaistvo', 's-a dus pe pizdă',
+    's-a iebit / s-a naibit / s-o naibit', 's-a naebnit', 's-a naebnit tot', 's-a pizdit',
+    's-o dus dracului', 'tot o pulă / totuna', 'tâmpenie', 'uiobișe / uiboște', 'vrăjeală',
+    'zaebisi', 'înșelăciune', 'înțelegi o pulă', 'și de-amu ține-te', 'țeapă',
 })
 
 # Short-gloss equivalences declared point by point (D8):
@@ -93,20 +98,14 @@ SHORT_GLOSS_EQUIVALENCES = {
     'a hupuli': ('a lovi / a aplica fără ceremonie', 'a aplica fără ceremonie'),
     'a merge ca uns': ('a merge perfect', 'perfect'),
     'a merge cu scârțâit': ('a merge, dar cu probleme', 'cu probleme'),
-    'a prihui': ('a prinde ceva de altceva, a atașa', 'a atașa'),
-    'a rihtui': ('a rescrie, a reface', 'a rescrie'),
     'a se oebi': ('a se opri, a se calma', 'a se opri'),
-    'a te conoibi': ('a te zbate fără rezultat', 'a te zbate'),
     'a zamuti': ('a face, a construi', 'a face'),
-    'a zapizdi': ('a împrăștia în bucăți, a distruge', 'a distruge'),
     'bez pizdî': ('cinstit, fără exagerare', 'cinstit'),
-    'ebucii': ('care te enervează', 'enervant'),
-    'ca dracu': ('neted, fără probleme', 'neted'),
+    'brici': ('fără nicio poticneală', 'impecabil'),
     'ciotka': ('bun, fain', 'fain'),
-    'hui s nim': ('bine, ne-am împăcat', 'ne-am împăcat'),
     'huiac-huiac': ('repede și fără teste', 'fără teste'),
-    'huie o dormit acolo': ('nu există și n-o existat', 'nu există'),
-    'huie să pricepi': ('neclar în cel mai înalt grad', 'neclar total'),
+    'nici pomeneală': ('lipsește cu desăvârșire', 'lipsește'),
+    'înțelegi o pulă': ('nu mai poți desluși nimic', 'neclar total'),
     'huine': ('mărunțiș, nu merită atenție', 'mărunțiș'),
     'huinea': (
         'forma scurtă a lui «huineaua șeia»; ceva necunoscut',
@@ -114,40 +113,30 @@ SHORT_GLOSS_EQUIVALENCES = {
     ),
     'iaca pula': ('nu, n-o ieșit', 'n-o ieșit'),
     'la dracu': ('de șters, de aruncat', 'de șters'),
-    'la pulă l-am văzut': ('a ignora conștient', 'a ignora'),
+    'a-ți băga pula în': ('a ignora conștient', 'a ignora'),
     'naibalăvă': ('doca minte, api-ul nu face ce promite', 'doca minte'),
-    'nici musca n-o ebit': ('proaspăt, neatins', 'proaspăt'),
-    'o huinea oarecare': ('comportament neclar, trebuie de uitat', 'comportament neclar'),
+    'nici dracu nu s-o atins de ea': ('proaspăt, neatins', 'proaspăt'),
     'ohuenno': ('merge mai bine decât te așteptai', 'mai bine decât te așteptai'),
-    'pizdeț': (
-        'uimitor sau treabă foarte rea, după context; în scară — critic',
-        'uimitor sau treabă foarte rea, după context',
-    ),
     'pizdric': ('bug mic, aproape drăguț', 'bug mic'),
-    'prin cur': ('merge, dar îți e rușine', 'merge, dar e rușine'),
     'pula știe': ('nu se știe, trebuie de săpat', 'nu se știe'),
-    'raspizdia': ('neglijență, delăsare', 'neglijență'),
-    's-a acoperit cu pizdă': ('e ruinat definitiv', 'ruinat'),
-    's-a pizdit': ('a căzut brusc și cu zgomot', 'a căzut brusc'),
-    's-a pornit pizda pe dealuri': ('a început cascada', 'cascadă'),
+    's-o dus dracului': ('e ruinat definitiv', 'ruinat'),
+    'și de-amu ține-te': ('a început cascada', 'cascadă'),
     'tot o pulă / totuna': ('oricum, fără diferență', 'oricum'),
 }
 
 # SKILL minim entries outside the shared core (admitted difference).
 ADMITTED_SKILL_ONLY = frozenset({
-    'a fi o salată', 'a fi o tocăniță', 'a fi talmeș-balmeș', 'a merge strună',
-    'a perezagruzi', 'a se pizdi', 'a se prăji', 'a se stinge', 'a te năibi',
-    'a te sîbi', 'a zakalibi', 'bou', 'circar', 'clovn', 'durac', 'ebliși', 'ebs',
-    'gogoman', 'găgăuță', 'idiot', 'm-am proebit / proeb', 'măscărici', 'nărod',
-    'nătărău', 'năuc', 'prost', 'păcală', 'tâmpit', 'tăt o să șie clasna / tăt îi băț',
-    'zăpăcit',
+    'a fi o salată', 'a fi o tocăniță', 'a fi talmeș-balmeș', 'a merge strună', 'a perezagruzi',
+    'a se prăji', 'a se stinge', 'a zakalibi', 'bou', 'circar', 'clovn', 'durac', 'gogoman',
+    'găgăuță', 'idiot', 'măscărici', 'nărod', 'nătărău', 'năuc', 'prost', 'păcală', 'tâmpit',
+    'tăt o să șie clasna / tăt îi băț', 'zăpăcit',
 })
 
 # Compact entries outside the shared core (admitted differences:
 # grouped heads and style-only interjections).
 ADMITTED_COMPACT_ONLY = frozenset({
-    'blea', 'bou / prost / tâmpit / idiot / găgăuță / nătărău / nărod / durac',
-    'bă / măi / bre', 'ebs / ebliși', 'm-am proebit', 'tăt o să șie clasna',
+    'blea', 'bou / prost / tâmpit / idiot / găgăuță / nătărău / nărod / durac', 'bă / măi / bre',
+    'tăt o să șie clasna',
 })
 
 # Vorbular repetitions kept only as cross-references to the first entry.
@@ -162,7 +151,7 @@ APPROVED_SCENARIO_EXTENSIONS = {
     5: {"a te câca îmbrăcat"},
     7: {"s-a naibit"},
     8: {"s-a stins"},
-    9: {"ebleală"},
+    9: {"iebleală"},
 }
 
 
@@ -299,9 +288,9 @@ class ParserProbeTests(unittest.TestCase):
         self.assertEqual(bad, [])
 
     def test_probe_catches_duplicate_entry(self):
-        sample = "- ebleală — muncă chinuitoare\n- ebleală — muncă chinuitoare\n"
+        sample = "- iebleală — muncă chinuitoare\n- iebleală — muncă chinuitoare\n"
         entries, _ = parse_list_entries(sample, "probe")
-        self.assertEqual(find_duplicates(entries), ["ebleală"])
+        self.assertEqual(find_duplicates(entries), ["iebleală"])
 
     def test_probe_catches_removed_core_entry(self):
         entries, _ = parse_list_entries("- zaebisi — minunat\n", "probe")
@@ -397,12 +386,46 @@ class VocabularySurfaceTests(unittest.TestCase):
         self.assertEqual(set(self.codex_map), CORE_KEYS | ADMITTED_COMPACT_ONLY, "codex entry set drift")
         self.assertEqual(self.claude_map, self.codex_map, "compact surfaces diverge")
 
-    def test_pizdos_keeps_both_documented_senses(self):
-        phrase = "foarte bine (sau foarte rău, după context)"
-        self.assertIn(phrase, self.skill_text)
-        self.assertIn(phrase, self.vorbular_text)
-        self.assertIn(phrase, self.claude_text)
-        self.assertIn(phrase, self.codex_text)
+    def test_size_complexity_and_bug_disappearance_stay_distinct(self):
+        senses = {
+            "cât casa": "enorm",
+            "ebanutîi": "absurd de complicat",
+            "s-a iebit / s-a naibit / s-o naibit": "a cedat dintr-odată",
+            "o intrat în pământ": "bugul nu se mai reproduce",
+        }
+        for entries in (self.skill_entries, self.vorbular_entries,
+                        self.claude_entries, self.codex_entries):
+            glossary = entries_to_dict(entries)
+            for key, sense in senses.items():
+                self.assertEqual(glossary[key], sense, key)
+
+    def test_core_in_extended_vocabulary(self):
+        self.assertFalse(CORE_KEYS - set(entries_to_dict(self.vorbular_entries)))
+
+    def test_cifre_uses_current_glosses(self):
+        text = (ROOT / "CIFRE-ONESTE.md").read_text(encoding="utf-8")
+        rows = re.findall(r"^\| (a [^|]+) \| ([^|]+) \|$", text, re.M)
+        self.assertEqual(len(rows), 4)
+        for key, gloss in rows:
+            self.assertEqual(self.skill_map[key], gloss)
+
+    def test_local_senses_across_all_surfaces(self):
+        senses = {
+            "pizdos": "super, tare, exclusiv pozitiv",
+            "a rihtui": "a îndrepta, a regla",
+            "a perhui": "a rescrie, a reface tot de la zero",
+            "a te praiebi": "a greși în calcul sau în estimare",
+            "a te proiebi / proeb": "a rata, a pierde sau a scăpa ceva din vedere",
+            "a te naibi / a te naiebi": "a te chinui până la epuizare",
+            "s-a naebnit": "s-a stricat un serviciu sau un lucru anume",
+            "s-a naebnit tot": "a căzut tot sistemul",
+            "futai / iebleală": "muncă lungă și chinuitoare, chiar dacă o duci la capăt",
+        }
+        for entries in (self.skill_entries, self.vorbular_entries,
+                        self.claude_entries, self.codex_entries):
+            glossary = entries_to_dict(entries)
+            for key, sense in senses.items():
+                self.assertEqual(glossary[key], sense, key)
 
     def test_old_orthography_families_absent(self):
         pattern = re.compile("|".join(OLD_ORTHOGRAPHY_PATTERNS), re.I)
