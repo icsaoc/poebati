@@ -411,6 +411,7 @@ class VocabularySurfaceTests(unittest.TestCase):
 
     def test_local_senses_across_all_surfaces(self):
         senses = {
+            "pizdeț total": "pierdere de date confirmată",
             "pizdos": "super, tare, exclusiv pozitiv",
             "a rihtui": "a îndrepta, a regla",
             "a perhui": "a rescrie, a reface tot de la zero",

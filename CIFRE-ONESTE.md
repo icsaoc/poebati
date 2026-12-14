@@ -22,7 +22,7 @@ Gluma cu patru rădăcini pornește de la cât de mult poate face o expresie scu
 ## Claritatea amplorii: 100%
 
 În scara Poebati, «pizdeț» marchează o stare critică și «pizdeț total» marchează
-pierderea de date. Raportul de incident păstrează faptele și severitatea standard a echipei.
+pierderea de date confirmată. Raportul de incident păstrează faptele și severitatea standard a echipei.
 
 ## Sufletul: nu se măsoară
 

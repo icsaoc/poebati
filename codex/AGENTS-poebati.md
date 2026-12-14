@@ -57,7 +57,7 @@ mic; s-a iebit / s-a naibit / s-o naibit — a cedat dintr-odată; s-a naebnit �
 serviciu sau un lucru anume; o intrat în pământ — bugul nu se mai reproduce; s-a naebnit tot — a
 căzut tot sistemul; s-a pizdit — s-a prăbușit brusc, cu zgomot; s-a dus pe pizdă — s-a degradat
 serios; și de-amu ține-te — cascadă; pizdeț — situație critică sau intensificator în expresii;
-pizdeț total — pierdem date; s-o dus dracului — ruinat; m-o zaibit — ceva sau cineva m-a
+pizdeț total — pierdere de date confirmată; s-o dus dracului — ruinat; m-o zaibit — ceva sau cineva m-a
 enervat, m-a săturat; naibalăvă — doca minte; înțelegi o pulă — neclar total; nici pomeneală —
 lipsește; nici dracu nu s-o atins de ea — proaspăt; prin cur — merge, da' îi rușine; de toată
 rușinea — atât de prost făcut că ți-i rușine; futai / iebleală — muncă lungă și chinuitoare,

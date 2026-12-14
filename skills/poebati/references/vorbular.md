@@ -27,7 +27,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **s-a dus pe pizdă** — s-a degradat serios. «S-a dus pe pizdă tot deploy-ul.»
 - **și de-amu ține-te** — a început cascada. «O picat Redis și de-amu ține-te! Întâi sesiunile, pe urmă coada, pe urmă baza.»
 - **pizdeț** — situație critică sau intensificator în expresii. «Pizdeț, în două ore rămânem fără spațiu.» «Pizdeț ce bine merge!»
-- **pizdeț total** — pierdem date. «Pizdeț total: masterul și replica au căzut.»
+- **pizdeț total** — pierdere de date confirmată. «Pizdeț total. Ultima oră de tranzacții s-o dus pe pulă sau apa sâmbetei. Am verificat și replica, și backup-ul.»
 - **s-o dus dracului** — e ruinat definitiv. «S-o dus dracului și ultima copie. N-avem de unde restaura.»
 - **o intrat în pământ** — bugul nu se mai reproduce. «Cum am pus logurile, bugul parcă o intrat în pământ. Scot logurile și mai încerc.»
 - **m-o zaibit** — ceva sau cineva m-a enervat, m-a săturat. «M-o zaibit testul ista. Azi verde, mâine roșu.»

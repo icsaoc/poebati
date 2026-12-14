@@ -106,7 +106,7 @@ Stare:
 - s-a dus pe pizdă — s-a degradat serios
 - și de-amu ține-te — a început cascada
 - pizdeț — situație critică sau intensificator în expresii
-- pizdeț total — pierdem date
+- pizdeț total — pierdere de date confirmată
 - s-o dus dracului — e ruinat definitiv
 - m-o zaibit — ceva sau cineva m-a enervat, m-a săturat
 - naibalăvă — doca minte, API-ul nu face ce promite
