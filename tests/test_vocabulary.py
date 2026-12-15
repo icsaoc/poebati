@@ -7,6 +7,7 @@ the registered spellings are the ones actually used in the project,
 it is not a general rule about the letter î.
 """
 
+import json
 import re
 import unittest
 from collections import Counter
@@ -35,8 +36,8 @@ SCAN_FILES = [
 ]
 
 # D1 editorial registry: spellings kept as project usage (see vorbular
-# entries for bez pizdî, ebanutîi, hitroviebanîi).
-ALLOWED_GRAI = ('hitroviebanîi', 'pizdî', 'ebanutîi')
+# entries for bez pizdî, ebanîi, ebanutîi, hitroviebanîi).
+ALLOWED_GRAI = ('ebanîi', 'hitroviebanîi', 'pizdî', 'ebanutîi')
 
 # Old-spelling families (whole word, case-insensitive, with flexions).
 OLD_ORTHOGRAPHY_PATTERNS = [
@@ -54,32 +55,32 @@ OLD_ORTHOGRAPHY_PATTERNS = [
 
 CORE_KEYS = frozenset({
     'a bate pula prin sat / a bate huie / a freca huie', 'a fi belea', 'a fi bâlci', 'a fi circ',
-    'a fi harababură', 'a fi jale', 'a fi o ciorbă', 'a fi o mămăligă', 'a fi prăpăd',
+    'a fi harababură', 'a fi jale', 'a fi prăpăd',
     'a fi tămbălău', 'a fi varză', 'a hupuli', 'a merge ca uns', 'a merge cu scârțâit',
-    'a perhui', 'a pizdani / a huiacni', 'a prihuiti', 'a rashui', 'a rihtui', 'a se oebi',
-    'a se pizdi', 'a te conoibi', 'a te câca îmbrăcat', 'a te naibi / a te naiebi',
-    'a te praiebi', 'a te proiebi / proeb', 'a te sibi / a o sibi din gară',
+    'a perhui', 'a pizdani / a huiacni', 'a prihuiti', 'a rashui', 'a rihtui', 'a se paiebi',
+    'a se pizdi', 'a te conoibi', 'a te câca îmbrăcat', 'a te naiebi',
+    'a te praiebi', 'a te proiebi / proieb', 'a o sibi din gară',
     'a te snimi / a o șterge', 'a te vrubi', 'a te zaibi',
     'a te învârti ca curu-n căldare / a te fofoi', 'a te învârti în cerc', 'a ușidi vaprosuri',
     'a zaibi narodu', 'a zamuti', 'a zapizdi', 'a-ți băga pula în',
-    'acolo încă nici pula nu-i făcut', 'ahuiencik', 'bez pizdî', 'bla-bla', 'brici',
-    'caraghioslâc', 'chinezării', 'ciotka', 'circ cu cai', 'cur', 'cât casa',
+    'acolo încă nici pula nu-i făcut', 'ahuencik', 'bez pizdî', 'bla-bla', 'brici',
+    'ciotka', 'circ cu cai', 'cât casa',
     'cât să nu zici că n-avem', 'căcat', 'de ce pula mea', 'de te caci pe tine',
-    'de toată rușinea', 'din ochi', 'dohuia', 'drăcie', 'drăcovenie', 'ebanutîi', 'farsă', 'fund',
-    'futai / iebleală', 'hitroviebanîi / hitroviebană / hitroviebano', 'hui s nim', 'huiac',
-    'huiac-huiac', 'huine', 'huinea', 'huineaua șeia', 'huiniușcă', 'huiovină / pulavină',
-    'iaca pula', 'idiotenie', 'iebliși', 'iebs', 'iebucios / iebucoasă / iebucioși / iebucoase',
-    'jeg', 'klasna', 'la dracu', 'm-o zaibit', 'maladeț', 'mascaradă', 'mizerie', 'măgărie',
-    'nah / nahuia', 'naibalăvă', 'nehuiova', 'nerozie', 'ni-i da lampaciki',
+    'de toată rușinea', 'din ochi', 'dohuia', 'drăcie', 'drăcovenie', 'ebanîi', 'ebanutîi',
+    'futai / ebleală', 'hitroviebanîi / hitroviebană / hitroviebano', 'hui s nim', 'huiac',
+    'huiac-huiac', 'huine', 'huinea', 'huineaua șeia', 'huiniușcă', 'pulavina',
+    'iaca pula', 'idiotenie', 'ebliși', 'ebs', 'ebucii / ebuceaia',
+    'jeg', 'klasna', 'la dracu', 'm-o zaibit', 'maladeț', 'mizerie', 'măgărie',
+    'nah / nahuia', 'naibalăvă', 'nehuiova', 'ni-i da lampaciki',
     'nici dracu nu s-o atins de ea', 'nici o pulă / nici pula', 'nici pomeneală',
     'nu mă vâră în tupic', 'nu-mi fute mosorica', 'o huinea oareși', 'o intrat în pământ',
     'ohuenno', 'paebati', 'perezagruzcă', 'pizdeș', 'pizdeț', 'pizdeț total', 'pizdiucică',
-    'pizdiulină / pizdulină', 'pizdos', 'pizdric', 'poebeni / huetă', 'pohui / pohuist',
+    'pizdiulină', 'pizdos', 'pizdric', 'poebeni / huetă', 'pohui',
     'porcărie', 'prin cur', 'prostie', 'pula știe', 'puteovii', 'putoare', 'păcăleală',
     'păsărească', 'rahat', 'raspizdeaistvo', 's-a dus pe pizdă',
     's-a iebit / s-a naibit / s-o naibit', 's-a naebnit', 's-a naebnit tot', 's-a pizdit',
-    's-o dus dracului', 'tot o pulă / totuna', 'tâmpenie', 'uiobișe / uiboște', 'vrăjeală',
-    'zaebisi', 'înșelăciune', 'înțelegi o pulă', 'și de-amu ține-te', 'țeapă',
+    's-o dus dracului', 'tot o pulă / totuna', 'tâmpenie', 'uiboște', 'vrăjeală',
+    'zaebisi', 'înțelegi o pulă', 'și de-amu ține-te', 'țeapă',
 })
 
 # Short-gloss equivalences declared point by point (D8):
@@ -90,15 +91,13 @@ SHORT_GLOSS_EQUIVALENCES = {
     'a fi circ': ('a fi o scenă ridicolă, cu martori', 'scenă ridicolă'),
     'a fi harababură': ('a fi dezordine', 'dezordine'),
     'a fi jale': ('a fi vai de capul nostru', 'vai de capul nostru'),
-    'a fi o ciorbă': ('a fi un amestec', 'amestec'),
-    'a fi o mămăligă': ('a fi un haos', 'haos'),
     'a fi prăpăd': ('a fi dezastru', 'dezastru'),
     'a fi tămbălău': ('a fi confuzie', 'confuzie'),
     'a fi varză': ('a fi un haos', 'haos'),
     'a hupuli': ('a lovi / a aplica fără ceremonie', 'a aplica fără ceremonie'),
     'a merge ca uns': ('a merge perfect', 'perfect'),
     'a merge cu scârțâit': ('a merge, dar cu probleme', 'cu probleme'),
-    'a se oebi': ('a se opri, a se calma', 'a se opri'),
+    'a se paiebi': ('a se opri, a se calma', 'a se opri'),
     'a zamuti': ('a face, a construi', 'a face'),
     'bez pizdî': ('cinstit, fără exagerare', 'cinstit'),
     'brici': ('fără nicio poticneală', 'impecabil'),
@@ -107,10 +106,6 @@ SHORT_GLOSS_EQUIVALENCES = {
     'nici pomeneală': ('lipsește cu desăvârșire', 'lipsește'),
     'înțelegi o pulă': ('nu mai poți desluși nimic', 'neclar total'),
     'huine': ('mărunțiș, nu merită atenție', 'mărunțiș'),
-    'huinea': (
-        'forma scurtă a lui «huineaua șeia»; ceva necunoscut',
-        'formă scurtă pentru ceva necunoscut',
-    ),
     'iaca pula': ('nu, n-o ieșit', 'n-o ieșit'),
     'la dracu': ('de șters, de aruncat', 'de șters'),
     'a-ți băga pula în': ('a ignora conștient', 'a ignora'),
@@ -126,16 +121,15 @@ SHORT_GLOSS_EQUIVALENCES = {
 
 # SKILL minim entries outside the shared core (admitted difference).
 ADMITTED_SKILL_ONLY = frozenset({
-    'a fi o salată', 'a fi o tocăniță', 'a fi talmeș-balmeș', 'a merge strună', 'a perezagruzi',
-    'a se prăji', 'a se stinge', 'a zakalibi', 'bou', 'circar', 'clovn', 'durac', 'gogoman',
-    'găgăuță', 'idiot', 'măscărici', 'nărod', 'nătărău', 'năuc', 'prost', 'păcală', 'tâmpit',
-    'tăt o să șie clasna / tăt îi băț', 'zăpăcit',
+    'a fi talmeș-balmeș', 'a merge strună', 'a perezagruzi',
+    'a se prăji', 'a se stinge', 'a zakalibi',
+    'tăt o să șie clasna / tăt îi băț',
 })
 
 # Compact entries outside the shared core (admitted differences:
 # grouped heads and style-only interjections).
 ADMITTED_COMPACT_ONLY = frozenset({
-    'blea', 'bou / prost / tâmpit / idiot / găgăuță / nătărău / nărod / durac', 'bă / măi / bre',
+    'blea', 'bă / măi / bre',
     'tăt o să șie clasna',
 })
 
@@ -151,7 +145,7 @@ APPROVED_SCENARIO_EXTENSIONS = {
     5: {"a te câca îmbrăcat"},
     7: {"s-a naibit"},
     8: {"s-a stins"},
-    9: {"iebleală"},
+    9: {"ebleală"},
 }
 
 
@@ -288,9 +282,9 @@ class ParserProbeTests(unittest.TestCase):
         self.assertEqual(bad, [])
 
     def test_probe_catches_duplicate_entry(self):
-        sample = "- iebleală — muncă chinuitoare\n- iebleală — muncă chinuitoare\n"
+        sample = "- ebleală — muncă chinuitoare\n- ebleală — muncă chinuitoare\n"
         entries, _ = parse_list_entries(sample, "probe")
-        self.assertEqual(find_duplicates(entries), ["iebleală"])
+        self.assertEqual(find_duplicates(entries), ["ebleală"])
 
     def test_probe_catches_removed_core_entry(self):
         entries, _ = parse_list_entries("- zaebisi — minunat\n", "probe")
@@ -416,17 +410,36 @@ class VocabularySurfaceTests(unittest.TestCase):
             "a rihtui": "a îndrepta, a regla",
             "a perhui": "a rescrie, a reface tot de la zero",
             "a te praiebi": "a greși în calcul sau în estimare",
-            "a te proiebi / proeb": "a rata, a pierde sau a scăpa ceva din vedere",
-            "a te naibi / a te naiebi": "a te chinui până la epuizare",
+            "a te proiebi / proieb": "a rata, a pierde sau a scăpa ceva din vedere",
+            "a te naiebi": "a te chinui până la epuizare",
             "s-a naebnit": "s-a stricat un serviciu sau un lucru anume",
             "s-a naebnit tot": "a căzut tot sistemul",
-            "futai / iebleală": "muncă lungă și chinuitoare, chiar dacă o duci la capăt",
+            "futai / ebleală": "muncă lungă și chinuitoare, chiar dacă o duci la capăt",
         }
         for entries in (self.skill_entries, self.vorbular_entries,
                         self.claude_entries, self.codex_entries):
             glossary = entries_to_dict(entries)
             for key, sense in senses.items():
                 self.assertEqual(glossary[key], sense, key)
+
+    def test_retired_forms_absent_from_runtime(self):
+        retired = re.compile(
+            r"\b(?:iebucios|iebucoasă|iebucioși|iebucoase|iebleală|ebeală|ieblan|iebanîi|"
+            r"iebs|iebliși?|proeb(?:-?ul)?|oebi|oebească|a te naibi|m-am naibit|a te sibi|"
+            r"uiobișe|pizdulină|ahuiencik|huiovin[ăa]|chinezării|găgăuță|nătărău|nărod)\b",
+            re.I,
+        )
+        for path in SCAN_FILES:
+            with self.subTest(path=path):
+                self.assertNotRegex(path.read_text(encoding="utf-8"), retired)
+
+    def test_spoken_examples_keep_senses_and_number(self):
+        for example in (
+            "Un timeout ebucii, o eroare ebuceaia", "Workeri ebucii și alerte ebuceaia",
+            "M-am naiebit cu certificatele", "S-o naibit joba", "Proiebul îi al meu",
+            "O să se paiebească", "perhuiești tot modulul", "rashuiești tot layout-ul",
+        ):
+            self.assertIn(example, self.vorbular_text)
 
     def test_old_orthography_families_absent(self):
         pattern = re.compile("|".join(OLD_ORTHOGRAPHY_PATTERNS), re.I)
@@ -484,6 +497,32 @@ class ScaleTests(unittest.TestCase):
                 self.scenario_scale[step][1], expected,
                 f"scenariuri.md step {step} lexicon is not canonical + approved extensions",
             )
+
+    def test_incident_guidance_matches_across_styles(self):
+        def incident_rule(text):
+            return re.search(r"^- La incident, .*?(?:\n  .*)*$", text, re.M)[0]
+
+        rule = incident_rule(self.skill_text)
+        self.assertIn("se umple discul", rule)
+        for style in (self.claude_text, self.codex_text):
+            self.assertEqual(incident_rule(style), rule)
+
+    def test_examples_do_not_stack_praise_or_describe_capacity_as_a_crash(self):
+        praise = r"\b(?:zaebisi|brici|pizdos|ohuenno|ahuencik|nehuiova)\b"
+        for source in (self.scenarii_text, VORBULAR.read_text(encoding="utf-8")):
+            for example in re.findall("«([^»]+)»", source):
+                self.assertLessEqual(len(re.findall(praise, example, re.I)), 1, example)
+                self.assertNotRegex(example, r"(?i)\bspațiul(?: liber)? s-[ao] (?:naibit|naebnit|pizdit)\b")
+
+    def test_manual_evaluation_cases_are_distinct_and_complete(self):
+        cases = json.loads((ROOT / "evals/evals.json").read_text(encoding="utf-8"))["evals"]
+        for key in ("id", "name", "prompt"):
+            self.assertEqual(len({case[key] for case in cases}), len(cases))
+        names = {case["name"] for case in cases}
+        self.assertTrue({"disk-capacity", "one-observation", "error-volume"} <= names)
+        for case in cases:
+            self.assertTrue(case["expected_output"].strip())
+            self.assertGreaterEqual(len(case["expectations"]), 2)
 
     def test_scenarii_delimit_9_10(self):
         self.assertIn("cu risc de pierdere a datelor", self.scenario_scale[9][0])

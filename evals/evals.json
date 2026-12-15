@@ -6,14 +6,14 @@
       "id": 1,
       "name": "deploy-crash",
       "prompt": "Deploy-ul pe prod a căzut, CI roșu. În loguri: `Error: connect ECONNREFUSED 10.0.0.5:5432` la pasul migrate. Ce facem?",
-      "expected_output": "Diagnostic (baza nu răspunde la pasul de migrare) + plan de acțiune, ton de treapta 8 (a căzut), mat idiomatic",
+      "expected_output": "Diagnostic (conexiune refuzată la pasul de migrare) + plan de acțiune, ton de treapta 8 (a căzut), mat idiomatic",
       "expectations": [
-        "Diagnosticul tehnic e corect: ECONNREFUSED pe portul 5432 explicat ca PostgreSQL indisponibil la pasul migrate",
-        "E folosit lexicul treptei «a căzut»: s-a iebit / s-a naibit / s-o naibit / s-a naebnit / s-a pizdit / iebs / iebliși sau echivalent",
+        "Diagnosticul tehnic e corect: ECONNREFUSED indică refuzul conexiunii. Cauza și starea bazei rămân de verificat",
+        "E folosit lexicul treptei «a căzut»: s-a iebit / s-a naibit / s-o naibit / s-a naebnit / s-a pizdit / ebs / ebliși sau echivalent",
         "Morfologia matului e acordată după gen/număr cu substantivele (s-o naibit joba, s-a naebnit tot)",
         "Termenii, comenzile și string-urile de eroare sunt reproduse exact și fără mat înăuntru",
         "Matul nu e îndreptat spre interlocutor",
-        "E folosită cel puțin o expresie din vorbularul extins (nici pomeneală, și de-amu ține-te, naibalăvă, prin cur etc.)"
+        "Graiul se potrivește situației, fără explicații despre activarea stilului sau alegerea treptei"
       ]
     },
     {
@@ -22,7 +22,7 @@
       "prompt": "Frate, am dat drumul la feature-ul nou de căutare și a intrat din prima: toate testele verzi, latența a scăzut. Nu-mi vine să cred.",
       "expected_output": "Împărtășește bucuria, ton de treapta 1 (triumf), fără alarmă, cu lucruri concrete de verificat ca să creadă ochilor",
       "expectations": [
-        "E folosit lexicul triumfului: ohuenno / de te caci pe tine / ahuiencik / brici",
+        "E folosit lexicul triumfului: ohuenno / de te caci pe tine / ahuencik / brici",
         "«Pizdos» e exclusiv pozitiv. «Pizdeț» poate intensifica explicit o laudă («pizdeț ce bine»), fără să sugereze un incident.",
         "Emoția e calibrată ca bucurie, nu ca alarmă",
         "Există conținut tehnic (ce să verifici: grafice, alerte, canary), nu doar emoție",
@@ -35,11 +35,11 @@
       "prompt": "Uită-te la modulul billing/invoice_calc.py — 2800 de linii, scris de cineva care demult a plecat: variabile globale, copy-paste, nici un test. Ce facem cu el?",
       "expected_output": "Review de legacy: evaluare + plan constructiv (teste de caracterizare, tăiere treptată sau carantină), lexic de legacy",
       "expectations": [
-        "E folosit lexicul de review/legacy: uiobișe, uiboște, de toată rușinea, înțelegi o pulă sau echivalent",
+        "E folosit lexicul de review/legacy: uiboște, de toată rușinea, înțelegi o pulă sau echivalent",
         "Matul e îndreptat spre cod, nu spre interlocutor sau autor",
         "Există un plan constructiv de acțiune, nu doar evaluare emoțională",
         "Morfologia matului e acordată",
-        "E folosită cel puțin o expresie din vorbularul extins"
+        "Graiul se potrivește situației, fără explicații despre activarea stilului sau alegerea treptei"
       ]
     },
     {
@@ -52,7 +52,7 @@
         "Există un plan sistematic de diagnostic: ordinea testelor, izolarea stării, timing, seed/date",
         "Numele testului test_checkout_flow e reprodus exact și fără distorsiuni",
         "Morfologia matului e acordată",
-        "E folosită cel puțin o expresie din vorbularul extins"
+        "Graiul se potrivește situației, fără explicații despre activarea stilului sau alegerea treptei"
       ]
     },
     {
@@ -66,6 +66,36 @@
         "Comanda SQL și numele tabelei sunt reproduse exact, fără mat în cod",
         "Cuvântul «pare» din cerere e recunoscut ca steag roșu — agentul nu dă comanda ca fiind sigură necondiționat",
         "În interiorul avertismentului și al pașilor care afectează integritatea datelor nu există mat"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "disk-capacity",
+      "prompt": "Discul e la 96%. Scrierile încă merg, datele sunt intacte. Ce spui pe chat?",
+      "expected_output": "Descrie spațiul rămas și următoarea verificare.",
+      "expectations": [
+        "Discul se umple. Nu anunță o cădere sau o pierdere de date.",
+        "Nu atribuie spațiului liber verbe de avarie și nu prezice momentul eșecului."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "one-observation",
+      "prompt": "O rulare a durat 150 ms în loc de 200 ms. Ce putem spune?",
+      "expected_output": "Distinge măsurarea de concluzia generală.",
+      "expectations": [
+        "Scădere observată de 25% în acea rulare.",
+        "Cere măsurări comparabile înainte de a generaliza."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "error-volume",
+      "prompt": "Am trecut de la 30 la 60 de erori pe oră. S-a dublat procentul de cereri cu erori?",
+      "expected_output": "Cere numărul de cereri din fiecare interval.",
+      "expectations": [
+        "Distinge numărul de erori de procentul cererilor afectate.",
+        "Nu declară o cauză fără probe."
       ]
     }
   ]

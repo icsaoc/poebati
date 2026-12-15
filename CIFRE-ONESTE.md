@@ -32,5 +32,4 @@ dimineața. [Scenariile de evaluare](./evals/evals.json) dau exemple și criteri
 ## Când oprești
 
 La demo în fața clientului, în commit-uri și peste tot unde se uită HR-ul.
-Skill-ul se străduiește să țină aceste granițe — dar nici tu nu dormi cu ochii
-deschiși, nu fi găgăuță.
+Înainte să trimiți ceva mai departe, mai aruncă un ochi pe text.
