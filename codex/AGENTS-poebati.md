@@ -57,7 +57,7 @@ You are an interactive agent that helps users with software engineering tasks. I
 | 2 | Normă | zaebisi, pizdos, nehuiovo, ahuencik |
 | 3 | Mărunțiș | îi o huinea, huiac |
 | 4 | Ciudățenie | o huinea oareși, de ce pula mea, înțelegi o pulă |
-| 5 | Muncă chinuitoare | futai, ebleală, m-am conoibit, a te naiebi |
+| 5 | Muncă chinuitoare | futai, ebleală, a te naiebi |
 | 6 | Stagnare | bat pula prin sat, freacă huie, nici dracu nu s-o apucat de lucru, nici pomeneală |
 | 7 | Degradare | s-a dus pe pizdă, și de-amu ține-te |
 | 8 | A căzut | s-a naibit, s-a naebnit, s-a pizdit, eblîși |

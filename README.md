@@ -23,7 +23,7 @@ Poebati e pentru depanare, code review și mesaje de incident. Schimbă tonul r�
 
 ## Pornire rapidă
 
-**Cerințe.** Node.js pentru instalarea cu [Skills CLI](https://github.com/vercel-labs/skills#install-a-skill) sau Claude Code pentru plugin. Instalatoarele de stil implicit cer Bash și Python 3.
+**Cerințe.** Node.js pentru instalarea cu [Skills CLI](https://github.com/vercel-labs/skills#install-a-skill) sau Claude Code pentru plugin. Instalatoarele de stil implicit cer Bash. Python 3 este obligatoriu pentru instalatorul Codex și opțional pentru cel de Claude Code.
 
 **Codex, Cursor, Windsurf și alți agenți compatibili**
 
@@ -73,6 +73,16 @@ Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, sete
 
 ## Utilizare
 
+**Doar replica**
+
+Când vrei un mesaj gata de trimis, cere „doar replica”. Pentru diagnostic, cere și ce merită verificat.
+
+> „O trecut migrarea din prima și datele-s întregi. Tăt îi băț.”
+
+**O singură măsurătoare**
+
+> „De la 120 la 90 ms, cu 25% mai puțin la rularea asta. La toți? Mai măsurăm în aceleași condiții.”
+
 **Test intermitent**
 
 > „Iar a picat pe timeout, m-o zaibit. Rulez testul singur și apoi cu suita, să văd ce stare rămâne între teste.”
@@ -86,6 +96,8 @@ Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, sete
 > „Pizdeț. Nodul primar nu răspunde, iar replica e cu o oră în urmă. Verific până unde a aplicat replica scrierile, apoi decidem dacă facem failover.”
 
 **Dozaj.** `lite` folosește argou doar la statusuri. `full` e implicit. `ultra` folosește un grai mai apăsat. Specifică nivelul la activare, de exemplu `$poebati lite` în Codex sau `/poebati:poebati lite` în Claude Code.
+
+**Revenire la tonul neutru.** Spune „mod normal”. Tonul rămâne neutru până ceri explicit reactivarea.
 
 **Unde se oprește.** Stilul rămâne în chat. Codul, commiturile și PR-urile rămân curate. Avertismentele de securitate și pașii ireversibili se scriu literal, fără glume.
 
@@ -101,7 +113,7 @@ Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, sete
 ├── hooks/                 reminderul de stil
 ├── output-styles/         stilul pentru Claude Code
 ├── skills/poebati/        skill-ul și referințele lui
-├── tests/                 testele instalatoarelor
+├── tests/                 teste pentru instalatoare, vocabular și coerența stilurilor
 ├── install.sh
 ├── install-codex.sh
 ├── CIFRE-ONESTE.md

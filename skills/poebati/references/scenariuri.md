@@ -39,7 +39,7 @@ Lexic: o huinea oareși, de ce pula mea, înțelegi o pulă.
 
 ### 5. Muncă chinuitoare — merge cu chiu, cu vai
 
-Lexic: futai, ebleală, m-am conoibit, a te naiebi, a te câca îmbrăcat.
+Lexic: futai, ebleală, a te naiebi, a te câca îmbrăcat.
 
 - «M-am naiebit două zile cu aliasurile din webpack. Atâta futai pentru două căi relative! Da’ amu se compilează.»
 
