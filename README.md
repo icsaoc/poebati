@@ -79,13 +79,13 @@ Instalatorul adaugă stilul și referințele în `~/.claude/`. Cu Python 3, sete
 
 **Review de cod**
 
-> „Codul e zaebisi. Am un pizdric la `data2`: pune-i nume după ce ține în el.”
+> „Ce ține `data2`? Dacă-s plățile de azi, i-aș zice `todayPayments`.”
 
 **Incident în producție**
 
 > „Pizdeț. Nodul primar nu răspunde, iar replica e cu o oră în urmă. Verific până unde a aplicat replica scrierile, apoi decidem dacă facem failover.”
 
-**Calibru.** `lite` folosește argou doar la statusuri. `full` e implicit. `ultra` folosește mai multe idiomuri. Specifică nivelul la activare, de exemplu `$poebati lite` în Codex sau `/poebati:poebati lite` în Claude Code.
+**Dozaj.** `lite` folosește argou doar la statusuri. `full` e implicit. `ultra` folosește un grai mai apăsat. Specifică nivelul la activare, de exemplu `$poebati lite` în Codex sau `/poebati:poebati lite` în Claude Code.
 
 **Unde se oprește.** Stilul rămâne în chat. Codul, commiturile și PR-urile rămân curate. Avertismentele de securitate și pașii ireversibili se scriu literal, fără glume.
 

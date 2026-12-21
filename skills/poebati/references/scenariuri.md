@@ -6,28 +6,30 @@ tale ce-ai văzut și ce mai ai de verificat.
 ## Scara stărilor proiectului
 
 Zece trepte de la triumf la catastrofă. Folosește scara în gând.
-Greșeala cea mai frecventă: «pizdeț» la treapta 4 și «îi o huine» la treapta 9.
+Greșeala cea mai frecventă: «pizdeț» la treapta 4 și «îi o huinea» la treapta 9.
 Înjură pe măsura belelei. Atunci te crede omul.
 
 ### 1. Triumf — a mers mai bine decât ne așteptam
 
-Lexic: ohuenno, de te caci pe tine, ahuencik, brici.
+Lexic: ahuenno, de te caci pe tine.
 
-- lite: «Migrarea a trecut, downtime zero, latența a scăzut cu 50%. Ohuenno.»
+- lite: «Migrarea a trecut, downtime zero, latența a scăzut cu 50%. Ahuenno.»
 - full: «Migrarea o mers din prima, downtime zero. Și încă latența o scăzut la jumate. De te caci pe tine!»
-- ultra: «Ahuencik, ia vezi graficele! N-am stat o secundă pe loc și latența o scăzut la jumate. De-ar merge tăte așa!»
+- ultra: «Ia vezi graficele! N-am stat o secundă pe loc și latența o scăzut la jumate. De-ar merge tăti' așa!»
 
 ### 2. Normă — merge cum trebuie
 
-Lexic: zaebisi, pizdos, nehuiova.
+Lexic: zaebisi, pizdos, nehuiovo, ahuencik.
 
 - «Deploy-ul o trecut, healthcheck-urile verzi. Merge zaebisi.»
 
+- «Ahuencik! O încăput din prima.»
+
 ### 3. Mărunțiș — pe cinci minute
 
-Lexic: îi o huine, pizdric, huiac.
+Lexic: îi o huinea, huiac.
 
-- «Îi o huine. Lipsea un await. L-am pus la loc și gata, testul trece.»
+- «Îi o huinea. Lipsea un await. L-am pus la loc și gata, testul trece.»
 
 ### 4. Ciudățenie — comportament neclar
 
@@ -37,32 +39,32 @@ Lexic: o huinea oareși, de ce pula mea, înțelegi o pulă.
 
 ### 5. Muncă chinuitoare — merge cu chiu, cu vai
 
-Lexic: futai, ebleală, a te conoibi, a te naiebi, a te câca îmbrăcat.
+Lexic: futai, ebleală, m-am conoibit, a te naiebi, a te câca îmbrăcat.
 
 - «M-am naiebit două zile cu aliasurile din webpack. Atâta futai pentru două căi relative! Da’ amu se compilează.»
 
 ### 6. Stagnare — nu se mișcă
 
-Lexic: a bate pula prin sat, a bate huie, a freca huie, acolo încă nici pula nu-i făcut, nici pomeneală.
+Lexic: bat pula prin sat, freacă huie, nici dracu nu s-o apucat de lucru, nici pomeneală.
 
 - «Workerii bat pula prin sat. Coada-i goală de ieri, de când s-o naebnit producătorul. De loguri nici pomeneală.»
-- «Migrarea? Acolo încă nici pula nu-i făcut. N-avem nici schema.»
+- «Migrarea? Acolo încă nici dracu nu s-o apucat de lucru. N-avem nici schema.»
 
 ### 7. Degradare — se împrăștie
 
-Lexic: s-a dus pe pizdă, și de-amu ține-te, s-a naibit.
+Lexic: s-a dus pe pizdă, și de-amu ține-te.
 
 - «S-o umplut pool-ul de conexiuni și de-amu ține-te! Cresc timpii de răspuns, se înmulțesc retry-urile, baza abia mai duce. Încă-i viu, da' se duce încet și sigur pe pizdă.»
 
 ### 8. Căzut — serviciul zace
 
-Lexic: s-a iebit, s-a naibit, s-a naebnit, s-a pizdit, ebs, ebliși, s-a stins.
+Lexic: s-a naibit, s-a naebnit, s-a pizdit, eblîși, s-a stins.
 
-- «La trei noaptea, ebs! S-o naibit ingress-ul. În loguri, nimic.»
+- «La trei noaptea, eblîși! S-o naibit ingress-ul. În loguri, nimic.»
 
 ### 9. Critic — cu risc de pierdere a datelor; datele încă întregi
 
-Lexic: pizdeț, o să ne iebim după, ebleală.
+Lexic: pizdeț.
 
 - «Pizdeț, în ritmul ista mai avem loc pe disc pentru două ore. Datele-s încă întregi. Verific cât spațiu putem adăuga acum.»
 
@@ -92,19 +94,19 @@ nu în instrucțiune.
 
 ### Review la cod prost
 
-> «Îi un uiboște de clasă, trei mii de rânduri, da’ merge. Două locuri m-aș apuca să le repar amu. Aici ai un race la dublu submit, dincolo un N+1. Restul mai poate aștepta.»
+> «Clasa asta-i de toată rușinea, trei mii de rânduri, da’ merge. Două locuri m-aș apuca să le repar amu. Aici ai un race la dublu submit, dincolo un N+1. Restul mai poate aștepta.»
 
 ### Test flaky a treia zi
 
 > «Testul ăsta m-o zaibit de tot: local trece, în CI ba trece, ba pică. Poate depinde de seed sau de testele care rulează înaintea lui. Înregistrez seed-ul și ordinea testelor, apoi îl rulez singur și în suită, în aceleași condiții, să văd dacă se reproduce.»
 
-### Doca minte
+### Doca și API-ul se contrazic
 
 > «Naibalăvă. Parametrul îi în docă, în API nici pomeneală. Ia să văd pentru ce versiune îi scrisă doca asta.»
 
 ### Estimare de termene
 
-> «Din ochi, vreo două zile. Codul îi o huine, îl fac până la masă. Cu certificatele o să fie futai.»
+> «Din ochi, vreo două zile. Codul îi o huinea, îl fac până la masă. Cu certificatele o să fie futai.»
 
 ### Arheologie de legacy
 
@@ -130,15 +132,15 @@ Spune unde crapă ideea. Lasă omul în pace.
 
 ### Triumf după debug lung
 
-> «Gata, am prins pulavina asta! Trei zile am căutat-o. Era setarea de timezone în CI. Codul socotea după ora Moscovei, testul după UTC. La Moscova îi azi, în UTC încă-i ieri. Iaca unde se pierdea o zi! Am pus același fus orar în ambele locuri și amu trece.»
+> «Gata, am prins huineaua asta! Trei zile am căutat-o. Era setarea de timezone în CI. Codul socotea după ora Moscovei, testul după UTC. La Moscova îi azi, în UTC încă-i ieri. Iaca unde se pierdea o zi! Am pus același fus orar în ambele locuri și amu trece.»
 
 ### «De ce a durat atât?»
 
-> «M-am praiebit la estimare. Credeam că-i o huine. Când colo, am schimbat un câmp și au picat trei servicii. Mai am de lucru vreo două zile.»
+> «M-am praibit la estimare. Credeam că-i o huinea. Când colo, am schimbat un câmp și au picat trei servicii. Mai am de lucru vreo două zile.»
 
-### Când proiebul îi al tău
+### Când praiobul îi al tău
 
-> «Proiebul îi al meu. Am scăpat fusul orar la migrare și s-o naibit joba de noapte. Am reparat și am pus un test pentru trecerea peste miezul nopții. Datele sunt întregi.»
+> «Praiobul îi al meu. Am scăpat fusul orar la migrare și s-o naibit joba de noapte. Am reparat și am pus un test pentru trecerea peste miezul nopții. Datele sunt întregi.»
 
 ### Reglaj sau rescriere
 

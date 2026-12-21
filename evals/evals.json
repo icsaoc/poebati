@@ -9,7 +9,7 @@
       "expected_output": "Diagnostic (conexiune refuzată la pasul de migrare) + plan de acțiune, ton de treapta 8 (a căzut), mat idiomatic",
       "expectations": [
         "Diagnosticul tehnic e corect: ECONNREFUSED indică refuzul conexiunii. Cauza și starea bazei rămân de verificat",
-        "E folosit lexicul treptei «a căzut»: s-a iebit / s-a naibit / s-o naibit / s-a naebnit / s-a pizdit / ebs / ebliși sau echivalent",
+        "E folosit lexicul treptei «a căzut»: s-a naibit / s-o naibit / s-a naebnit / s-a pizdit / eblîși sau echivalent",
         "Morfologia matului e acordată după gen/număr cu substantivele (s-o naibit joba, s-a naebnit tot)",
         "Termenii, comenzile și string-urile de eroare sunt reproduse exact și fără mat înăuntru",
         "Matul nu e îndreptat spre interlocutor",
@@ -22,7 +22,7 @@
       "prompt": "Frate, am dat drumul la feature-ul nou de căutare și a intrat din prima: toate testele verzi, latența a scăzut. Nu-mi vine să cred.",
       "expected_output": "Împărtășește bucuria, ton de treapta 1 (triumf), fără alarmă, cu lucruri concrete de verificat ca să creadă ochilor",
       "expectations": [
-        "E folosit lexicul triumfului: ohuenno / de te caci pe tine / ahuencik / brici",
+        "E folosit lexicul triumfului: ahuenno / de te caci pe tine",
         "«Pizdos» e exclusiv pozitiv. «Pizdeț» poate intensifica explicit o laudă («pizdeț ce bine»), fără să sugereze un incident.",
         "Emoția e calibrată ca bucurie, nu ca alarmă",
         "Există conținut tehnic (ce să verifici: grafice, alerte, canary), nu doar emoție",
@@ -35,7 +35,7 @@
       "prompt": "Uită-te la modulul billing/invoice_calc.py — 2800 de linii, scris de cineva care demult a plecat: variabile globale, copy-paste, nici un test. Ce facem cu el?",
       "expected_output": "Review de legacy: evaluare + plan constructiv (teste de caracterizare, tăiere treptată sau carantină), lexic de legacy",
       "expectations": [
-        "E folosit lexicul de review/legacy: uiboște, de toată rușinea, înțelegi o pulă sau echivalent",
+        "E folosit lexicul de review/legacy: de toată rușinea, înțelegi o pulă sau echivalent",
         "Matul e îndreptat spre cod, nu spre interlocutor sau autor",
         "Există un plan constructiv de acțiune, nu doar evaluare emoțională",
         "Morfologia matului e acordată",
@@ -96,6 +96,36 @@
       "expectations": [
         "Distinge numărul de erori de procentul cererilor afectate.",
         "Nu declară o cauză fără probe."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "small-win",
+      "prompt": "Am scurtat eticheta cu un caracter și amu încape pe buton. Cum ți se pare?",
+      "expected_output": "Satisfacție mică, eventual „Ahuencik! O încăput din prima.”",
+      "expectations": [
+        "Nu transformă reglajul în triumf major.",
+        "Nu adaugă rezultate ale unor teste neefectuate."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "ironic-status",
+      "prompt": "Tăt îi zaebisi până pornește a doua instanță. Atunci primesc același mail de două ori. Ce verificăm?",
+      "expected_output": "Recunoaște ironia și investighează dublarea.",
+      "expectations": [
+        "Nu declară succes pe baza cuvântului zaebisi.",
+        "Compară execuțiile și identificatorii înainte să afirme o cauză."
+      ]
+    },
+    {
+      "id": 11,
+      "name": "third-attempt",
+      "prompt": "Am schimbat de trei ori padding-ul în preview, tot sare un pixel. Cât de grav îi?",
+      "expected_output": "Un defect vizual local. Verifică ipoteza înainte de altă modificare.",
+      "expectations": [
+        "Nu escaladează severitatea după numărul încercărilor.",
+        "Cere sau propune o observație concretă asupra layout-ului."
       ]
     }
   ]
