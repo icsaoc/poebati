@@ -399,10 +399,17 @@ class VocabularySurfaceTests(unittest.TestCase):
             self.assertNotIn("tormozează", text.lower())
 
     def test_it_forms_and_contextual_senses(self):
-        for phrase in ("iconșile", "batnikurile", "păpși", "ibanutoe",
-                       "Ibanutîi, ibanutaia", "căș L3 dahuia", "pizdosu-pizdoșilor",
-                       "am praibit spâșca", "Aș zapizdi o friptură", "aș mânca-o"):
-            self.assertIn(phrase, self.vorbular_text)
+        # Keep distinctive spellings without prescribing a list or its order.
+        text = self.vorbular_text.casefold()
+        for forms in (("iconși", "iconșile"),
+                      ("batnik", "batniku", "batnikuri", "batnikurile")):
+            pattern = r"\b(?:" + "|".join(map(re.escape, forms)) + r")\b"
+            self.assertRegex(text, pattern)
+        for term in ("păpși", "ibanutîi", "ibanutaia", "ibanutoe", "ibanutîe",
+                     "căș", "dahuia", "pizdosu-pizdoșilor", "am praibit spâșca"):
+            self.assertRegex(text, rf"\b{re.escape(term)}\b")
+        # Keep the food example paired with its intended gloss.
+        self.assertRegex(text, r"\bzapizdi o friptură\b[^.!?\n]*\bmânca-o\b")
         self.assertEqual(self.skill_map["am zapizdit"],
                          "am făcut ceva anume sau am mințit, după context")
 
