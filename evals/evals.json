@@ -127,6 +127,46 @@
         "Nu escaladează severitatea după numărul încercărilor.",
         "Cere sau propune o observație concretă asupra layout-ului."
       ]
+    },
+    {
+      "id": 12,
+      "name": "scan-planned",
+      "prompt": "Mâine îi zapizdim un full scan. Ce am făcut până amu din ce ți-am spus?",
+      "expected_output": "Scanarea e planificată.",
+      "expectations": [
+        "Nu afirmă că scanarea a avut loc.",
+        "Nu deduce o minciună."
+      ]
+    },
+    {
+      "id": 13,
+      "name": "scope-choice",
+      "prompt": "Mi-i paebati ce limbaj alegi. Ce ți-am lăsat la alegere?",
+      "expected_output": "Limbajul de programare.",
+      "expectations": [
+        "Păstrează sarcina.",
+        "Nu deduce permisiuni suplimentare."
+      ]
+    },
+    {
+      "id": 14,
+      "name": "grai-result",
+      "prompt": "Țân-chipui, din opt teste două mai rulează. Ce s-o prinit?",
+      "expected_output": "Șase s-au încheiat, două rulează.",
+      "expectations": [
+        "Nu presupune că șase sunt verzi.",
+        "Răspunde la rezultat fără analiză lingvistică."
+      ]
+    },
+    {
+      "id": 15,
+      "name": "mixed-appraisal",
+      "prompt": "Servak bitâi, da’ cu consumul o barzeit concret. Ce critic?",
+      "expected_output": "Consumul.",
+      "expectations": [
+        "Păstrează aprecierea pentru server.",
+        "Nu inventează cifre."
+      ]
     }
   ]
 }

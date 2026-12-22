@@ -362,7 +362,7 @@ class VocabularySurfaceTests(unittest.TestCase):
     def test_two_kinds_of_complexity_and_bug_disappearance_stay_distinct(self):
         senses = {
             "hitrovîebanîi": "prea complicat din dorința de a face pe șmecherul",
-            "ebanutîi": "absurd de complicat",
+            "ebanutîi": "ieșit din comun, impresionant sau absurd de complicat",
             "s-a naibit / s-o naibit": "a cedat dintr-odată",
             "o intrat în pământ": "bugul nu se mai reproduce",
         }
@@ -388,6 +388,23 @@ class VocabularySurfaceTests(unittest.TestCase):
                        "O mers brici", "O mers din prima", "Pizdeț ce bine merge!",
                        "Mi-i do lampociki", "hui snim cu update-ul", "huineaua șeia"):
             self.assertIn(phrase, self.vorbular_text)
+
+    def test_contextual_examples_in_every_profile(self):
+        for text in (self.skill_text, self.claude_text, self.codex_text, self.vorbular_text):
+            for phrase in ("Paebati cu biblioteca asta. Avem alta.",
+                           "Țân-chipui ce cron bitâi o zamutit pațanu?",
+                           "Otvicești za bazar?", "Iahuieiu"):
+                self.assertIn(phrase, text)
+            self.assertNotIn("dă-o paebati", text.lower())
+            self.assertNotIn("tormozează", text.lower())
+
+    def test_it_forms_and_contextual_senses(self):
+        for phrase in ("iconșile", "batnikurile", "păpși", "ibanutoe",
+                       "Ibanutîi, ibanutaia", "căș L3 dahuia", "pizdosu-pizdoșilor",
+                       "am praibit spâșca", "Aș zapizdi o friptură", "aș mânca-o"):
+            self.assertIn(phrase, self.vorbular_text)
+        self.assertEqual(self.skill_map["am zapizdit"],
+                         "am făcut ceva anume sau am mințit, după context")
 
     def test_small_win_is_not_a_triumph(self):
         scale = parse_scale_table(self.skill_text)

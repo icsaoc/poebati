@@ -17,7 +17,7 @@ Gluma cu patru rădăcini pornește de la cât de mult poate face o expresie scu
 | am zamutit | am făcut, am pus la cale |
 | am prihuit | am prins pe alături, am lipit repede |
 | rihtuim | reglăm, ajustăm |
-| am zapizdit | am mințit |
+| am zapizdit | am făcut ceva anume sau am mințit, după context |
 
 ## Claritatea amplorii: 100%
 

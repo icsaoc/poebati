@@ -42,7 +42,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **rihtuim** — reglăm, ajustăm. «Mai rihtuim oleacă pragul și măsurăm iar.»
 - **perhuiești** — rescrii de la zero. «Pentru un buton perhuiești tăt modulul?»
 - **rashuiești** — strici, împrăștii în bucăți. «Cu un singur flag rashuiești tăt layout-ul.»
-- **am zapizdit** — am mințit. «Am zapizdit că merge. Nici n-am pornit testele.»
+- **am zapizdit** — am făcut ceva anume sau am mințit, după context. «Am zapizdit un batnik pentru export.» «Am zapizdit că merge. Nici n-am pornit testele.»
 - **am huiacnit** — am aplicat repede. «Am huiacnit un hotfix.»
 - **m-am praibit** — am gafat. «M-am praibit la estimare. Am zis două ore, o ieșit două zile.»
 - **m-am conoibit** — m-am chinuit fără rezultat. «M-am conoibit cu webpack-ul și tăt degeaba.»
@@ -72,12 +72,12 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **iaca pula** — nu, n-o ieșit. «Iaca pula: rollback-ul iar a căzut.»
 - **hui snim** — lasă-l amu, putem reveni. «Nu s-a pus update-ul azi? Nu ș hui snim cu update-ul cela, mâine o să-l punem.»
 - **bez pizdî** — cinstit, fără exagerare. «Bez pizdî, fix-ul economisește o oră.»
-- **ebanutîi** — absurd de complicat. «Ce regex ebanutîi! Patru sute de semne ca să verifici o dată.»
+- **ebanutîi** — ieșit din comun, impresionant sau absurd de complicat. «Ce regex ebanutîi! Patru sute de semne ca să verifici o dată.»
 - **hitrovîebanîi** — prea complicat din dorința de a face pe șmecherul. «Un mecanism hitrovîebanîi cu trei servicii și două cozi pentru o treabă pe care o rezolvai cu un cron.»
 - **ebanîi** — când te-o scos din sărite. «Cron ebanîi. Iar o pornit de două ori.»
 - **ebucii / ebuceaia** — care te-o zaibit, care te enervează. «Un timeout ebucii, o eroare ebuceaia.» «Workeri ebucii și alerte ebuceaia.»
 - **pohui** — nu-mi pasă. «Pohui, merge și așa.»
-- **paebati** — las-o-n pula ei. «Paebati, tema o lăsăm pe mâine.»
+- **paebati** — nu contează sau las-o baltă, după context. «Paebati cu biblioteca asta. Avem alta.»
 - **ciotko** — clar, precis, fără improvizație. «Ciotko. Amu îi clar.» «O făcut-o ciotko.»
 - **klasno** — plăcut, bine. «Klasno, amu se vede și de unde vine eroarea.» «Tăt o să șie klasno.»
 - **tăt îi băț** — totul e în regulă acum. «— Cum o mers deploy-ul? — Tăt îi băț.»
@@ -100,11 +100,57 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **blea** — interjecție vulgară. «Blea, am șters branch-ul greșit.»
 - **la dracu** — de șters, de aruncat. «Microserviciile astea — la dracu, aici e monolit de cinci sute de linii.»
 
+## Graiul din IT
+
+Formele de aici țin de uzul proiectului. Alege după situație. În cod, căi, nume de fișiere și valori păstrează scrierea originală.
+
+| Când vorbești despre | Forme | Exemplu |
+|---|---|---|
+| calculator, server | compu, compuri, compurile · servak, servaku, servakuri | «Pe compu meu merge. Pe servak tormozește.» |
+| variantă | varic, varicu, varicuri, varicurile | «Mai am un varic. Folosim coada existentă.» |
+| folder, pictogramă | papcă, papci sau mai des păpși · iconcă, iconca, iconși, iconșile | «După update o dispărut iconșile de pe desktop.» |
+| fișier batch | batnik, batniku, batnikuri, batnikurile | «Batniku ista pornește servaku.» |
+| procesor, cache | proț, proțu, proțuri, proțurile · căș | «Proțu are căș L3 dahuia. Cât ocupă KV cache-ul încă n-am măsurat.» |
+
+## Ce spune fraza
+
+**A zapizdi.** Obiectul îți spune ce face omul. «Am zapizdit un script» — l-am scris. «I-am zapizdit un update» — l-am aplicat. «Îi zapizdim încă 32 GB» — adăugăm memorie. «Aș zapizdi o friptură» — aș mânca-o. «Îți zapizdesc un argument chetroi» anunță un argument de mare forță. «Am zapizdit că merge. Nici n-am încercat.» Aici recunosc minciuna. «O zapizdit un raport» poate exprima admirație. «M-am zapizdit» poate însemna că am exagerat sau m-am luat cu vorba. Când m-am luat cu vorba și am ratat momentul, «am praibit spâșca».
+
+**A pridumăi.** «Am pridumăit cum să scăpăm de al doilea query.» Poți și inventa ceva fără temei. «Parametrul ista l-am pridumăit eu. În API lipsește.» A pune lapșă pe urechi sau pi urechi înseamnă a duce cu vorba. O eroare singură nu dovedește intenția.
+
+**Pohui, poebati, paebati.** Ascultă ce lasă omul deoparte. «Paebati cu biblioteca asta. Avem alta.» Treci la alternativa disponibilă. «Mi-i poebati în ce limbaj îi scris» lasă limbajul la alegere. «Mai încercăm sau paebati?» cere o decizie. «Și paebati» poate închide discuția. «Paebati absoliutno» sau «absolutno poebati» întăresc indiferența. Stilul nu schimbă limitele sarcinii.
+
+**A se primi / prini.** «Ce s-o primit?» sau «Ce s-a prinit?» întreabă de rezultat. «Mi se prinește» spune că reușesc. «Se prinește că testam alt build» introduce o deducție. «Așa nu s-a prini» vorbește despre posibilitate. «Am vrut un script și s-o prinit o aplicație» descrie rezultatul neașteptat. În «serverul a primit cererea», verbul își păstrează sensul tehnic.
+
+**Bazar.** «Despre ce-i bazaru?» sau «Despre ce merge bazaru?» cer subiectul. «Bazaru merge despre RAM.» A bazări înseamnă a vorbi — bazaresc, bazarești, bazarește, bazărim, am bazărit. «Razisnește bazarul» cere explicații. «Slidește bazarul» cere atenție la afirmații. «Otvicești za bazar?» cere dovezi. «Pentru bazarul ista otvicesc» când le ai. «Bazar nu-i» poate fi acord, recunoaștere sau angajament. «Bazaru-i mort» încheie discuția ori confirmă definitiv decizia.
+
+**Pricol.** Poate fi o glumă sau o particularitate. «Care-i pricolul? Testul trece și fără funcția testată.» Pricoale sau pricoluri. «Am pornit de pricol și varicul vechi.» Mă pricălesc, te pricălești, se pricălește. «Un exemplu pricolinîi», «o idee pricolinaia» pentru ceva interesant ori hazliu.
+
+## Cât de tare și în ce sens
+
+**Ibanutîi, ibanutaia, ibanutoe, ibanutîe.** Poți admira niște proțuri ibanutîe sau te poți indigna de un preț ibanutîi. Contează ce anume e ieșit din comun. Iahuieiu exprimă uimire în ambele sensuri. «Iahuieiu, ce servak bitâi!» «Iahuieiu, atâta RAM pentru o iconcă?» Dahuia și dohuia exprimă cantitate mare.
+
+**Chetroi, chetraia, chetroi juc.** Într-o apreciere puternică, «un argument chetroi» poate fi monumental. «Pizdosu-pizdoșilor» e superlativul maxim. Spune la ce se referă aprecierea. «La compresie îi pizdosu-pizdoșilor. La consum încă măsurăm.» Folosește «bitâi» pentru admirație doar despre un cron sau un servak. «Țân-chipui ce cron bitâi o zamutit pațanu?»
+
+**Borzâi.** Își permite prea mult. «O început a barzei.» «Servaku barzeiește cu memoria.» «Ia mai taie din context, că deamu o barzeit cu consumul concret.» Aici «concret» întărește evaluarea de la capătul frazei. Merge și «concretno». În «ce ai măsurat concret?» cere precizie.
+
+**A tormozi** înseamnă a încetini. «Compu tormozește.» «Dă oleacă tormoz» cere o pauză. «Bucsuim» când lucrăm fără progres. «Am pierdut orientirovca» când am pierdut firul. Spune unde.
+
 ## Ritmul frazei
 
 „Tăti'” înseamnă „toate”. «S-au pornit tăti' alertele.» Lasă și „toate” când vine firesc.
 „O mers” spune că a funcționat. «O mers brici» spune cum, «O mers din prima» spune din câte încercări.
 «O mers, da’ mai bine nu mergea» e ironie. Spune și ce s-a stricat.
+
+«Țân-chipui» îl cheamă pe om să se mire cu tine. Poate deschide povestea, puncta descoperirea sau sta singur ca răspuns ironic. «O virgulă. Două zile pentru o virgulă, țân-chipui?»
+
+«Hai și ni-om razbiri» deschide investigația. «Ne razbirim» cât cercetăm, «ne-am razbirit» când am deslușit. «Da vdrug» exprimă o ipoteză sau speranță. «Pân-când» limitează ce știm la momentul actual. «Paliubomu» poate însemna oricum, neapărat, convingere sau un simplu da. Nu garantează următoarea rulare.
+
+«Karoci» rezumă. «Prosto» înseamnă pur și simplu. «Nu prosta tak o pus verificarea.» Avea un motiv. «Am pornit și varicul vechi, așa, prosta tak.» Fără un scop anume. «Na fseakii slucii» înseamnă pentru orice eventualitate. «Vabșe ne trebuie asta?» pune în discuție necesitatea. «Vabșe și îndiobște» merge la glumă. «Dapu kaneșna» confirmă sau ironizează, inclusiv propria gafă.
+
+«Tăt normal», «tăt îi rovna» și «tăt îi băț» merg când lucrurile sunt în regulă. «Ciotko», «ciotkos», «ciotkii», «ciotkă» după frază. «S-o prinit ciotkos.» «Baza», «asta-i baza», «iaca asta-i baza» exprimă acordul cu un principiu. «Baza, nu?» cere acordul. «Vseo» poate încheia o etapă, opri discuția sau marca o consecință bruscă.
+
+Bratișca, bratan, brat, pațanu și kent sunt adresări sau referiri familiare. Nu întoarce automat adresarea. Omul poate spune «bratișca» și tu poți intra direct în rezultat.
 
 ## Ce nu intră în vorbular — și nu va intra
 

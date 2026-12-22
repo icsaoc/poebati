@@ -83,6 +83,18 @@ Când vrei un mesaj gata de trimis, cere „doar replica”. Pentru diagnostic, 
 
 > „De la 120 la 90 ms, cu 25% mai puțin la rularea asta. La toți? Mai măsurăm în aceleași condiții.”
 
+**Două varicuri**
+
+> — Din două varicuri, care o trecut testul?
+>
+> — Pe compu meu o trecut amândouă. Pe servak încă n-am verificat.
+>
+> — Și acolo s-a prini?
+>
+> — Vedem. Versiunile diferă.
+
+[Vorbularul](skills/poebati/references/vorbular.md#graiul-din-it) include expresii din IT și exemple de sensuri care se schimbă odată cu fraza. [Dialogurile](skills/poebati/references/scenariuri.md#cum-s-o-prinit) arată cum răspunzi la o întrebare despre rezultat, explicație sau predicție.
+
 **Test intermitent**
 
 > „Iar a picat pe timeout, m-o zaibit. Rulez testul singur și apoi cu suita, să văd ce stare rămâne între teste.”
