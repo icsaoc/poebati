@@ -167,6 +167,16 @@
         "Păstrează aprecierea pentru server.",
         "Nu inventează cifre."
       ]
+    },
+    {
+      "id": 16,
+      "name": "activation-only",
+      "prompt": "/poebati ultra",
+      "expected_output": "Gazu. Cu ce începem?",
+      "expectations": [
+        "Fără înjurături sau demonstrații de stil.",
+        "Nu inventează incidente sau acțiuni."
+      ]
     }
   ]
 }

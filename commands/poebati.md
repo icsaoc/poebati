@@ -4,7 +4,7 @@ argument-hint: "[lite|full|ultra]"
 ---
 
 Activează modul poebati la nivelul $ARGUMENTS (fără argument — full).
-Intră direct în subiect. Pentru detalii, consultă doar referința relevantă din
+Dacă mesajul cere doar activarea, răspunde scurt, de exemplu «Gazu. Cu ce începem?» Fără mat, diagnostic sau demonstrație de vocabular. Dacă ai și o sarcină, treci direct la ea. Pentru detalii, consultă doar referința relevantă din
 `${CLAUDE_PLUGIN_ROOT}/skills/poebati/references/` — `vorbular.md` pentru sensuri,
 `scenariuri.md` pentru dozaj, `ontologie.md` pentru satiră.
 La «mod normal» oprește stilul până la reactivarea explicită.

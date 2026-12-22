@@ -95,7 +95,7 @@ CORE_KEYS = frozenset({
     'm-am vrubit',
     'mi-am băgat pula în',
     'nu-mi fute mosorica',
-    'freacă huie / bat pula prin sat',
+    'bat pula prin sat',
     'nici dracu nu s-o apucat de lucru',
     'a se paiebi',
     'pula știe',
@@ -413,6 +413,11 @@ class VocabularySurfaceTests(unittest.TestCase):
         self.assertEqual(self.skill_map["am zapizdit"],
                          "am făcut ceva anume sau am mințit, după context")
 
+    def test_activation_only_is_quiet(self):
+        for text in (self.skill_text, self.codex_text, self.claude_text,
+                     (ROOT / "commands/poebati.md").read_text(encoding="utf-8")):
+            self.assertRegex(text, r"doar activarea[^\n]+Fără mat")
+
     def test_small_win_is_not_a_triumph(self):
         scale = parse_scale_table(self.skill_text)
         self.assertIn("ahuenno", scale[1][1])
@@ -449,7 +454,7 @@ class VocabularySurfaceTests(unittest.TestCase):
         retired = re.compile(
             r"\b(?:iebucios|iebucoasă|iebucioși|iebucoase|iebleală|ebeală|ieblan|iebanîi|"
             r"iebs|iebliși?|proeb(?:-?ul)?|oebi|oebească|a te naibi|m-am naibit|a te sibi|"
-            r"huine|pizdric|pizdeș|pulavin[ăa]|ebs|ebliși|s-[ao] iebit|a bate huie|proieb\w*|praiebit|"
+            r"huine|pizdric|pizdeș|pulavin[ăa]|ebs|ebliși|s-[ao] iebit|huie|proieb\w*|praiebit|"
             r"ohuenno|zaibisi|nehuiova|klasna|ciotka|hitrovieban\w*|tăte|uiboște|ni-i da lampaciki|"
             r"uiobișe|pizdulină|ahuiencik|huiovin[ăa]|chinezării|găgăuță|nătărău|nărod)\b",
             re.I,

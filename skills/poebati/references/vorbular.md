@@ -56,7 +56,7 @@ forma și sensul pot fi comparate cu [inventarul de argou chișinăuian](https:/
 - **m-am vrubit** — am înțeles. «Amu m-am vrubit de unde vine eroarea.»
 - **mi-am băgat pula în** — am ignorat conștient. «Mi-am băgat pula în warning-ul ista. Praiobul îi al meu.»
 - **nu-mi fute mosorica** — nu complica, cerere a utilizatorului. «Nu-mi fute mosorica, dă-mi fix-ul.»
-- **freacă huie / bat pula prin sat** — stau degeaba. «Workerii freacă huie. Coada-i goală.» «De dimineață bat pula prin sat.»
+- **bat pula prin sat** — stau degeaba. «De dimineață bat pula prin sat.»
 - **nici dracu nu s-o apucat de lucru** — lucrul nici n-a început. «Migrarea? Acolo încă nici dracu nu s-o apucat de lucru.»
 - **a se paiebi** — a se opri, a se calma. «O să se paiebească după ce fixezi seed-ul.»
 

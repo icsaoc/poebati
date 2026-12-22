@@ -45,7 +45,7 @@ Lexic: futai, ebleală, a te naiebi, a te câca îmbrăcat.
 
 ### 6. Stagnare — nu se mișcă
 
-Lexic: bat pula prin sat, freacă huie, nici dracu nu s-o apucat de lucru, nici pomeneală, bucsuim.
+Lexic: bat pula prin sat, nici dracu nu s-o apucat de lucru, nici pomeneală, bucsuim.
 
 - «Workerii bat pula prin sat. Coada-i goală de ieri, de când s-o naebnit producătorul. De loguri nici pomeneală.»
 - «Migrarea? Acolo încă nici dracu nu s-o apucat de lucru. N-avem nici schema.»
